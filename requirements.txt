@@ -1,0 +1,2 @@
+# No third-party packages are required for the offline dashboard/database build.
+# Python 3.10+ standard library only.
