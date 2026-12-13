@@ -1,0 +1,816 @@
+txn_id,txn_date,txn_month,account_name,txn_type,dr_cr,amount,category_name,category_source,category_raw,merchant,description,payment_method,original_txn_id,transfer_ref,sign_corrected
+TXN000001,2025-01-01 00:10:16,2025-01,SBI Savings,EXPENSE,DR,349.41,Food & Dining,RULE,,Zomato,Late night order,UPI,,,N
+TXN000002,2025-01-01 08:10:43,2025-01,ICICI Credit Card,EXPENSE,DR,529.46,Food & Dining,RULE,,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000003,2025-01-01 13:41:33,2025-01,SBI Savings,EXPENSE,DR,1143.72,Education,MANUAL,Education,Udemy,Udemy payment,UPI,,,N
+TXN000004,2025-01-02 08:49:15,2025-01,HDFC Savings,EXPENSE,DR,336.05,Entertainment,MANUAL,movies,Smaaash,Smaaash payment,UPI,,,N
+TXN000005,2025-01-02 09:00:00,2025-01,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0001,N
+TXN000006,2025-01-02 09:00:00,2025-01,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0001,N
+TXN000007,2025-01-02 12:05:31,2025-01,SBI Savings,EXPENSE,DR,77.84,Uncategorised,DEFAULT,,Sharma General Store,UPI payment,UPI,,,N
+TXN000008,2025-01-02 18:04:37,2025-01,HDFC Savings,EXPENSE,DR,1058.79,Groceries,MANUAL,Grocery,BigBasket,BigBasket payment,UPI,,,N
+TXN000009,2025-01-03 10:15:00,2025-01,HDFC Savings,EXPENSE,DR,15000.0,Rent,MANUAL,Rent,Mr. R.K. Verma,House rent Jan 2025,Net Banking,,,N
+TXN000010,2025-01-03 12:35:10,2025-01,HDFC Savings,EXPENSE,DR,447.67,Food & Dining,MANUAL,Food and Dining,Starbucks,Starbucks payment,UPI,,,N
+TXN000011,2025-01-04 09:44:40,2025-01,HDFC Savings,EXPENSE,DR,393.83,Food & Dining,MANUAL,dining,McDonald's,McDonald's payment,Debit Card,,,N
+TXN000012,2025-01-04 10:53:00,2025-01,HDFC Savings,EXPENSE,DR,502.17,Food & Dining,MANUAL,Food and Dining,Starbucks,Starbucks payment,UPI,,,N
+TXN000013,2025-01-04 16:04:16,2025-01,HDFC Savings,EXPENSE,DR,280.41,Groceries,MANUAL,grocery,BigBasket,BigBasket payment,UPI,,,N
+TXN000014,2025-01-05 06:00:00,2025-01,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,RULE,,Netflix,Netflix subscription,Credit Card,,,N
+TXN000015,2025-01-05 19:16:13,2025-01,HDFC Savings,EXPENSE,DR,162.02,Food & Dining,MANUAL,food,Swiggy,Swiggy payment,UPI,,,N
+TXN000016,2025-01-05 20:22:21,2025-01,HDFC Savings,EXPENSE,DR,619.18,Food & Dining,RULE,,Domino's,Domino's payment,UPI,,,N
+TXN000017,2025-01-05 21:11:49,2025-01,HDFC Savings,EXPENSE,DR,874.96,Groceries,MANUAL,Grocery,Zepto,Zepto payment,Debit Card,,,N
+TXN000018,2025-01-06 14:13:04,2025-01,SBI Savings,EXPENSE,DR,619.84,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,Debit Card,,,N
+TXN000019,2025-01-07 11:37:37,2025-01,Cash,EXPENSE,DR,698.47,Uncategorised,DEFAULT,,Gupta Traders,UPI payment,Cash,,,N
+TXN000020,2025-01-07 14:18:51,2025-01,HDFC Savings,EXPENSE,DR,202.45,Food & Dining,MANUAL,Food & Dining,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000021,2025-01-08 08:33:08,2025-01,HDFC Savings,EXPENSE,DR,3412.2,Shopping,MANUAL,SHOPPING,Myntra,Myntra payment,Debit Card,,,N
+TXN000022,2025-01-08 20:07:13,2025-01,HDFC Savings,EXPENSE,DR,1556.06,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,N
+TXN000023,2025-01-08 22:29:18,2025-01,Cash,EXPENSE,DR,937.92,Health,MANUAL,medical,Tata 1mg,Tata 1mg payment,Cash,,,N
+TXN000024,2025-01-09 06:00:00,2025-01,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000025,2025-01-09 17:30:09,2025-01,HDFC Savings,EXPENSE,DR,422.44,Entertainment,MANUAL,Entertainment,PVR Cinemas,PVR Cinemas payment,UPI,,,N
+TXN000026,2025-01-10 16:03:04,2025-01,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0002,N
+TXN000027,2025-01-10 16:03:04,2025-01,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0002,N
+TXN000028,2025-01-10 23:46:12,2025-01,HDFC Savings,EXPENSE,DR,149.39,Food & Dining,MANUAL,Food and Dining,Starbucks,Starbucks payment,UPI,,,N
+TXN000029,2025-01-11 14:16:55,2025-01,SBI Savings,EXPENSE,DR,596.64,Food & Dining,MANUAL,food,Zomato,Zomato payment,UPI,,,N
+TXN000030,2025-01-12 11:22:54,2025-01,HDFC Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000031,2025-01-12 18:23:00,2025-01,SBI Savings,EXPENSE,DR,627.08,Food & Dining,MANUAL,Food and Dining,Starbucks,Starbucks payment,UPI,,,N
+TXN000032,2025-01-13 15:18:42,2025-01,HDFC Savings,EXPENSE,DR,414.9,Uncategorised,DEFAULT,,Ramesh Kumar,UPI payment,UPI,,,N
+TXN000033,2025-01-13 22:10:49,2025-01,HDFC Savings,EXPENSE,DR,595.0,Groceries,RULE,,Blinkit,Blinkit payment,Debit Card,,,N
+TXN000034,2025-01-14 11:30:54,2025-01,HDFC Savings,EXPENSE,DR,255.68,Groceries,RULE,,Blinkit,Blinkit payment,Debit Card,,,N
+TXN000035,2025-01-14 11:45:05,2025-01,HDFC Savings,EXPENSE,DR,913.55,Groceries,MANUAL,GROCERIES,BigBasket,BigBasket payment,UPI,,,N
+TXN000036,2025-01-14 13:25:25,2025-01,HDFC Savings,EXPENSE,DR,614.58,Personal Care,MANUAL,salon,Urban Company,Urban Company payment,UPI,,,N
+TXN000037,2025-01-15 06:00:00,2025-01,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,RULE,,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000038,2025-01-15 11:21:45,2025-01,Paytm Wallet,EXPENSE,DR,215.75,Food & Dining,MANUAL,dining,Domino's,Domino's payment,Wallet,,,N
+TXN000039,2025-01-15 12:33:08,2025-01,HDFC Savings,REFUND,CR,3412.2,Shopping,REFUND_ORIGINAL,,Myntra,Refund - order cancelled,Debit Card,TXN000021,,N
+TXN000040,2025-01-15 16:48:39,2025-01,HDFC Savings,EXPENSE,DR,616.8,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000041,2025-01-16 14:33:50,2025-01,HDFC Savings,EXPENSE,DR,332.82,Entertainment,RULE,,BookMyShow,BookMyShow payment,UPI,,,N
+TXN000042,2025-01-16 21:56:49,2025-01,HDFC Savings,EXPENSE,DR,137.15,Transport,MANUAL,travel local,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000043,2025-01-17 21:58:22,2025-01,HDFC Savings,EXPENSE,DR,636.91,Entertainment,RULE,,BookMyShow,BookMyShow payment,UPI,,,N
+TXN000044,2025-01-18 08:35:18,2025-01,Cash,EXPENSE,DR,69.32,Uncategorised,DEFAULT,,Local Vendor,UPI payment,Cash,,,N
+TXN000045,2025-01-18 09:08:37,2025-01,HDFC Savings,EXPENSE,DR,564.57,Groceries,MANUAL,Grocery,Reliance Fresh,Reliance Fresh payment,Debit Card,,,N
+TXN000046,2025-01-18 09:31:28,2025-01,HDFC Savings,EXPENSE,DR,552.95,Food & Dining,MANUAL,dining,Starbucks,Starbucks payment,UPI,,,N
+TXN000047,2025-01-18 17:21:09,2025-01,Paytm Wallet,EXPENSE,DR,43.25,Transport,MANUAL,travel local,Rapido,Rapido payment,Wallet,,,N
+TXN000048,2025-01-20 10:04:37,2025-01,HDFC Savings,EXPENSE,DR,2771.52,Shopping,MANUAL,SHOPPING,Ajio,Ajio payment,Debit Card,,,N
+TXN000049,2025-01-20 10:41:15,2025-01,HDFC Savings,EXPENSE,DR,349.0,Utilities,RULE,,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000050,2025-01-20 11:47:39,2025-01,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0003,N
+TXN000051,2025-01-20 11:47:39,2025-01,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0003,N
+TXN000052,2025-01-20 13:16:30,2025-01,Cash,EXPENSE,DR,338.51,Uncategorised,DEFAULT,,Gupta Traders,UPI payment,Cash,,,N
+TXN000053,2025-01-20 18:19:52,2025-01,HDFC Savings,EXPENSE,DR,1270.88,Personal Care,RULE,,Lakme Salon,Lakme Salon payment,UPI,,,N
+TXN000054,2025-01-20 19:55:50,2025-01,HDFC Savings,EXPENSE,DR,452.67,Uncategorised,MANUAL,others,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000055,2025-01-20 20:34:41,2025-01,HDFC Savings,EXPENSE,DR,161.11,Transport,MANUAL,Transport,Ola,Ola payment,UPI,,,N
+TXN000056,2025-01-22 18:51:07,2025-01,SBI Savings,EXPENSE,DR,132.1,Transport,MANUAL,Transport,Ola,Ola payment,UPI,,,N
+TXN000057,2025-01-23 12:11:45,2025-01,ICICI Credit Card,EXPENSE,DR,333.68,Food & Dining,RULE,,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000058,2025-01-24 16:06:36,2025-01,ICICI Credit Card,EXPENSE,DR,550.93,Food & Dining,MANUAL,dining,Haldiram's,Haldiram's payment,Credit Card,,,N
+TXN000059,2025-01-24 23:54:21,2025-01,ICICI Credit Card,EXPENSE,DR,588.29,Groceries,MANUAL,grocery,Zepto,Zepto payment,Credit Card,,,N
+TXN000060,2025-01-25 09:08:23,2025-01,HDFC Savings,EXPENSE,DR,549.94,Food & Dining,MANUAL,food,McDonald's,McDonald's payment,UPI,,,N
+TXN000061,2025-01-25 10:01:07,2025-01,HDFC Savings,EXPENSE,DR,310.88,Health,RULE,,Tata 1mg,Tata 1mg payment,Debit Card,,,N
+TXN000062,2025-01-26 12:50:48,2025-01,HDFC Savings,EXPENSE,DR,757.96,Uncategorised,DEFAULT,,Ramesh Kumar,UPI payment,UPI,,,N
+TXN000063,2025-01-26 19:42:01,2025-01,Paytm Wallet,EXPENSE,DR,96.54,Transport,RULE,,Uber,Uber payment,Wallet,,,N
+TXN000064,2025-01-26 21:33:08,2025-01,Paytm Wallet,EXPENSE,DR,157.21,Transport,MANUAL,Transport,Indian Oil,Indian Oil payment,Wallet,,,N
+TXN000065,2025-01-26 22:58:42,2025-01,HDFC Savings,EXPENSE,DR,281.54,Uncategorised,DEFAULT,,Shiv Shakti Enterprises,UPI payment,UPI,,,N
+TXN000066,2025-01-27 09:43:29,2025-01,HDFC Savings,EXPENSE,DR,820.67,Groceries,RULE,,DMart,DMart payment,UPI,,,N
+TXN000067,2025-01-27 14:55:43,2025-01,ICICI Credit Card,EXPENSE,DR,510.37,Personal Care,RULE,,Urban Company,Urban Company payment,Credit Card,,,N
+TXN000068,2025-01-27 20:46:28,2025-01,ICICI Credit Card,EXPENSE,DR,1119.86,Personal Care,MANUAL,personal care,Nykaa,Nykaa payment,Credit Card,,,N
+TXN000069,2025-01-27 22:15:38,2025-01,Cash,EXPENSE,DR,344.69,Transport,RULE,,Delhi Metro,Delhi Metro payment,Cash,,,N
+TXN000070,2025-01-28 19:37:11,2025-01,SBI Savings,EXPENSE,DR,70.53,Transport,MANUAL,transport,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000071,2025-01-29 14:09:48,2025-01,SBI Savings,EXPENSE,DR,133.98,Transport,RULE,,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000072,2025-01-29 15:42:13,2025-01,Paytm Wallet,EXPENSE,DR,149.05,Food & Dining,RULE,,Zomato,Zomato payment,Wallet,,,N
+TXN000073,2025-01-29 21:53:40,2025-01,ICICI Credit Card,EXPENSE,DR,561.54,Entertainment,MANUAL,entertainment,Smaaash,Smaaash payment,Credit Card,,,N
+TXN000074,2025-01-30 09:17:35,2025-01,HDFC Savings,EXPENSE,DR,1476.72,Health,RULE,,Practo,Practo payment,UPI,,,N
+TXN000075,2025-01-30 14:20:14,2025-01,HDFC Savings,EXPENSE,DR,309.89,Food & Dining,MANUAL,Food & Dining,Chai Point,Chai Point payment,UPI,,,N
+TXN000076,2025-01-30 18:57:22,2025-01,HDFC Savings,EXPENSE,DR,960.45,Personal Care,MANUAL,Personal Care,Lakme Salon,Lakme Salon payment,UPI,,,N
+TXN000077,2025-01-31 09:30:00,2025-01,HDFC Savings,INCOME,CR,68000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Jan 2025,Net Banking,,,N
+TXN000078,2025-01-31 19:14:10,2025-01,HDFC Savings,EXPENSE,DR,1045.33,Groceries,RULE,,Zepto,Zepto payment,UPI,,,N
+TXN000079,2025-01-31 20:14:40,2025-01,Cash,EXPENSE,DR,429.09,Uncategorised,MANUAL,Misc,Shiv Shakti Enterprises,UPI payment,Cash,,,N
+TXN000080,2025-01-31 23:44:07,2025-01,HDFC Savings,EXPENSE,DR,576.92,Food & Dining,MANUAL,food,Swiggy,Late night order,UPI,,,N
+TXN000081,2025-02-01 00:17:21,2025-02,HDFC Savings,EXPENSE,DR,533.83,Food & Dining,RULE,,Zomato,Late night order,UPI,,,N
+TXN000082,2025-02-02 09:00:00,2025-02,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0004,N
+TXN000083,2025-02-02 09:00:00,2025-02,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0004,N
+TXN000084,2025-02-02 13:57:10,2025-02,Cash,EXPENSE,DR,383.53,Transport,RULE,,Uber,Uber payment,Cash,,,N
+TXN000085,2025-02-03 10:15:00,2025-02,HDFC Savings,EXPENSE,DR,15000.0,Rent,RULE,,Mr. R.K. Verma,House rent Feb 2025,Net Banking,,,N
+TXN000086,2025-02-03 10:22:00,2025-02,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0006,N
+TXN000087,2025-02-03 10:22:00,2025-02,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0006,N
+TXN000088,2025-02-04 14:19:57,2025-02,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0005,N
+TXN000089,2025-02-04 14:19:57,2025-02,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0005,N
+TXN000090,2025-02-05 06:00:00,2025-02,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000091,2025-02-05 11:30:00,2025-02,HDFC Savings,TRANSFER,DR,5091.13,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Jan,Net Banking,,TRF-2025-0037,N
+TXN000092,2025-02-05 11:30:00,2025-02,ICICI Credit Card,TRANSFER,CR,5091.13,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Jan,Net Banking,,TRF-2025-0037,N
+TXN000093,2025-02-05 18:04:37,2025-02,SBI Savings,EXPENSE,DR,1070.65,Groceries,RULE,,Zepto,Zepto payment,Debit Card,,,N
+TXN000094,2025-02-06 19:13:17,2025-02,SBI Savings,EXPENSE,DR,252.66,Uncategorised,DEFAULT,,Ramesh Kumar,UPI payment,UPI,,,N
+TXN000095,2025-02-08 08:23:18,2025-02,SBI Savings,EXPENSE,DR,1173.41,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,N
+TXN000096,2025-02-08 09:13:50,2025-02,HDFC Savings,EXPENSE,DR,599.05,Food & Dining,MANUAL,food,Starbucks,Starbucks payment,UPI,,,N
+TXN000097,2025-02-08 13:10:48,2025-02,SBI Savings,EXPENSE,DR,247.84,Transport,MANUAL,Cab,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000098,2025-02-08 22:58:39,2025-02,HDFC Savings,EXPENSE,DR,155.1,Food & Dining,RULE,,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000099,2025-02-09 06:00:00,2025-02,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000100,2025-02-09 11:03:24,2025-02,HDFC Savings,EXPENSE,DR,724.5,Uncategorised,DEFAULT,,Sharma General Store,UPI payment,UPI,,,N
+TXN000101,2025-02-09 19:04:18,2025-02,HDFC Savings,EXPENSE,DR,246.44,Food & Dining,RULE,,Zomato,Zomato payment,UPI,,,N
+TXN000102,2025-02-10 21:38:26,2025-02,HDFC Savings,EXPENSE,DR,202.62,Food & Dining,MANUAL,Food & Dining,Starbucks,Starbucks payment,UPI,,,N
+TXN000103,2025-02-10 23:21:42,2025-02,Paytm Wallet,EXPENSE,DR,351.04,Food & Dining,MANUAL,Food & Dining,Haldiram's,Haldiram's payment,Wallet,,,N
+TXN000104,2025-02-11 12:02:08,2025-02,ICICI Credit Card,EXPENSE,DR,437.77,Entertainment,MANUAL,Entertainment,Smaaash,Smaaash payment,Credit Card,,,N
+TXN000105,2025-02-11 12:14:50,2025-02,HDFC Savings,EXPENSE,DR,159.12,Transport,MANUAL,travel local,Uber,Uber payment,UPI,,,N
+TXN000106,2025-02-11 14:08:00,2025-02,HDFC Savings,EXPENSE,DR,363.55,Transport,RULE,,Uber,Uber payment,UPI,,,N
+TXN000107,2025-02-11 16:16:06,2025-02,HDFC Savings,EXPENSE,DR,1024.92,Shopping,RULE,,Croma,Croma payment,Debit Card,,,N
+TXN000108,2025-02-12 23:03:57,2025-02,Cash,EXPENSE,DR,507.75,Health,RULE,,Apollo Pharmacy,Apollo Pharmacy payment,Cash,,,N
+TXN000109,2025-02-12 23:17:08,2025-02,HDFC Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000110,2025-02-15 06:00:00,2025-02,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,RULE,,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000111,2025-02-15 17:54:48,2025-02,HDFC Savings,EXPENSE,DR,364.24,Transport,RULE,,Ola,Ola payment,UPI,,,N
+TXN000112,2025-02-16 18:45:04,2025-02,HDFC Savings,EXPENSE,DR,1433.03,Shopping,MANUAL,Shopping,Croma,Croma payment,UPI,,,N
+TXN000113,2025-02-17 09:40:47,2025-02,ICICI Credit Card,EXPENSE,DR,614.59,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,Credit Card,,,N
+TXN000114,2025-02-17 11:24:57,2025-02,HDFC Savings,EXPENSE,DR,465.62,Food & Dining,MANUAL,Food and Dining,Zomato,Zomato payment,UPI,,,N
+TXN000115,2025-02-17 22:53:17,2025-02,HDFC Savings,EXPENSE,DR,203.62,Food & Dining,RULE,,Domino's,Domino's payment,UPI,,,N
+TXN000116,2025-02-18 11:15:05,2025-02,Paytm Wallet,EXPENSE,DR,154.59,Transport,RULE,,Ola,Ola payment,Wallet,,,N
+TXN000117,2025-02-19 18:41:37,2025-02,SBI Savings,EXPENSE,DR,820.96,Groceries,MANUAL,Grocery,Zepto,Zepto payment,Debit Card,,,N
+TXN000118,2025-02-19 23:20:48,2025-02,ICICI Credit Card,EXPENSE,DR,390.7,Food & Dining,RULE,,Chai Point,Chai Point payment,Credit Card,,,N
+TXN000119,2025-02-20 23:16:55,2025-02,HDFC Savings,EXPENSE,DR,349.0,Utilities,RULE,,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000120,2025-02-21 20:03:07,2025-02,Paytm Wallet,EXPENSE,DR,352.01,Food & Dining,RULE,,Chai Point,Chai Point payment,Wallet,,,N
+TXN000121,2025-02-22 09:26:30,2025-02,Cash,EXPENSE,DR,328.96,Transport,MANUAL,travel local,Uber,Uber payment,Cash,,,N
+TXN000122,2025-02-22 20:13:56,2025-02,ICICI Credit Card,EXPENSE,DR,3250.09,Shopping,RULE,,Flipkart,Flipkart payment,Credit Card,,,N
+TXN000123,2025-02-24 11:14:24,2025-02,HDFC Savings,EXPENSE,DR,367.27,Groceries,MANUAL,GROCERIES,Zepto,Zepto payment,Debit Card,,,N
+TXN000124,2025-02-26 11:04:22,2025-02,HDFC Savings,EXPENSE,DR,311.23,Food & Dining,RULE,,Zomato,Zomato payment,Unknown,,,N
+TXN000125,2025-02-26 12:26:44,2025-02,HDFC Savings,EXPENSE,DR,367.31,Uncategorised,DEFAULT,,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000126,2025-02-26 17:00:05,2025-02,HDFC Savings,EXPENSE,DR,192.63,Transport,RULE,,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000127,2025-02-27 09:08:24,2025-02,SBI Savings,EXPENSE,DR,766.93,Personal Care,RULE,,Nykaa,Nykaa payment,UPI,,,N
+TXN000128,2025-02-27 09:28:08,2025-02,HDFC Savings,EXPENSE,DR,529.65,Uncategorised,DEFAULT,,Gupta Traders,UPI payment,UPI,,,N
+TXN000129,2025-02-27 23:17:29,2025-02,HDFC Savings,EXPENSE,DR,561.76,Groceries,MANUAL,Grocery,BigBasket,BigBasket payment,UPI,,,N
+TXN000130,2025-02-28 09:30:00,2025-02,HDFC Savings,INCOME,CR,68000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Feb 2025,Net Banking,,,N
+TXN000131,2025-02-28 23:55:03,2025-02,HDFC Savings,EXPENSE,DR,530.38,Food & Dining,RULE,,Swiggy,Late night order,UPI,,,N
+TXN000132,2025-03-01 00:12:12,2025-03,HDFC Savings,EXPENSE,DR,314.28,Food & Dining,MANUAL,Food and Dining,Zomato,Late night order,UPI,,,N
+TXN000133,2025-03-01 12:29:46,2025-03,SBI Savings,EXPENSE,DR,917.22,Groceries,RULE,,DMart,DMart payment,UPI,,,N
+TXN000134,2025-03-01 17:49:13,2025-03,ICICI Credit Card,EXPENSE,DR,142.94,Food & Dining,RULE,,Zomato,Zomato payment,Credit Card,,,N
+TXN000135,2025-03-02 09:00:00,2025-03,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0007,N
+TXN000136,2025-03-02 09:00:00,2025-03,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0007,N
+TXN000137,2025-03-02 09:06:29,2025-03,HDFC Savings,EXPENSE,DR,346.76,Food & Dining,RULE,,Domino's,Domino's payment,UPI,,,N
+TXN000138,2025-03-02 17:41:38,2025-03,ICICI Credit Card,EXPENSE,DR,444.42,Entertainment,MANUAL,entertainment,BookMyShow,BookMyShow payment,Credit Card,,,N
+TXN000139,2025-03-02 18:37:12,2025-03,HDFC Savings,EXPENSE,DR,645.64,Food & Dining,RULE,,McDonald's,McDonald's payment,UPI,,,N
+TXN000140,2025-03-03 08:52:38,2025-03,HDFC Savings,EXPENSE,DR,1348.88,Education,MANUAL,education,Udemy,Udemy payment,UPI,,,N
+TXN000141,2025-03-03 10:15:00,2025-03,HDFC Savings,EXPENSE,DR,15000.0,Rent,MANUAL,Rent,Mr. R.K. Verma,House rent Mar 2025,Net Banking,,,N
+TXN000142,2025-03-04 17:05:00,2025-03,HDFC Savings,EXPENSE,DR,822.64,Groceries,RULE,,Zepto,Zepto payment,UPI,,,N
+TXN000143,2025-03-05 06:00:00,2025-03,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000144,2025-03-05 08:45:34,2025-03,Paytm Wallet,EXPENSE,DR,186.01,Food & Dining,MANUAL,FOOD,Haldiram's,Haldiram's payment,Wallet,,,N
+TXN000145,2025-03-05 11:30:00,2025-03,HDFC Savings,TRANSFER,DR,5590.15,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Feb,Net Banking,,TRF-2025-0038,N
+TXN000146,2025-03-05 11:30:00,2025-03,ICICI Credit Card,TRANSFER,CR,5590.15,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Feb,Net Banking,,TRF-2025-0038,N
+TXN000147,2025-03-05 12:23:16,2025-03,HDFC Savings,EXPENSE,DR,315.7,Food & Dining,MANUAL,Food & Dining,Starbucks,Starbucks payment,UPI,,,N
+TXN000148,2025-03-05 12:23:33,2025-03,Paytm Wallet,EXPENSE,DR,244.16,Transport,MANUAL,travel local,Rapido,Rapido payment,Wallet,,,N
+TXN000149,2025-03-07 02:13:56,2025-03,ICICI Credit Card,REFUND,CR,3250.09,Shopping,REFUND_ORIGINAL,,Flipkart,Refund - order cancelled,Credit Card,TXN000122,,N
+TXN000150,2025-03-07 07:27:32,2025-03,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0008,N
+TXN000151,2025-03-07 07:27:32,2025-03,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0008,N
+TXN000152,2025-03-07 16:18:51,2025-03,SBI Savings,EXPENSE,DR,763.55,Uncategorised,DEFAULT,,Gupta Traders,UPI payment,UPI,,,N
+TXN000153,2025-03-07 17:21:23,2025-03,HDFC Savings,EXPENSE,DR,469.68,Health,RULE,,Tata 1mg,Tata 1mg payment,UPI,,,N
+TXN000154,2025-03-08 20:31:41,2025-03,HDFC Savings,EXPENSE,DR,1768.45,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,N
+TXN000155,2025-03-08 21:31:11,2025-03,HDFC Savings,EXPENSE,DR,634.43,Food & Dining,MANUAL,Food and Dining,Zomato,Zomato payment,UPI,,,N
+TXN000156,2025-03-09 06:00:00,2025-03,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000157,2025-03-11 13:32:34,2025-03,HDFC Savings,EXPENSE,DR,549.11,Food & Dining,MANUAL,dining,Swiggy,Swiggy payment,UPI,,,N
+TXN000158,2025-03-11 14:39:48,2025-03,SBI Savings,EXPENSE,DR,121.94,Food & Dining,MANUAL,dining,Zomato,Zomato payment,UPI,,,N
+TXN000159,2025-03-11 18:50:37,2025-03,HDFC Savings,EXPENSE,DR,91.45,Transport,RULE,,Ola,Ola payment,UPI,,,N
+TXN000160,2025-03-12 11:57:31,2025-03,HDFC Savings,EXPENSE,DR,1114.07,Personal Care,RULE,,Urban Company,Urban Company payment,UPI,,,N
+TXN000161,2025-03-12 12:34:15,2025-03,HDFC Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000162,2025-03-12 13:26:59,2025-03,HDFC Savings,EXPENSE,DR,1023.29,Groceries,MANUAL,grocery,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000163,2025-03-12 14:44:21,2025-03,Cash,EXPENSE,DR,236.14,Uncategorised,DEFAULT,,Shiv Shakti Enterprises,UPI payment,Cash,,,N
+TXN000164,2025-03-13 15:42:11,2025-03,ICICI Credit Card,EXPENSE,DR,2376.41,Shopping,RULE,,Myntra,Myntra payment,Credit Card,,,N
+TXN000165,2025-03-13 23:43:43,2025-03,ICICI Credit Card,EXPENSE,DR,648.33,Groceries,MANUAL,grocery,Zepto,Zepto payment,Credit Card,,,N
+TXN000166,2025-03-15 06:00:00,2025-03,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,RULE,,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000167,2025-03-15 11:08:25,2025-03,SBI Savings,EXPENSE,DR,637.42,Food & Dining,MANUAL,Food and Dining,Domino's,Domino's payment,UPI,,,N
+TXN000168,2025-03-15 13:49:29,2025-03,HDFC Savings,EXPENSE,DR,1199.49,Shopping,MANUAL,Shopping,Croma,Croma payment,Debit Card,,,N
+TXN000169,2025-03-17 15:35:11,2025-03,HDFC Savings,EXPENSE,DR,572.63,Uncategorised,DEFAULT,,Local Vendor,UPI payment,UPI,,,N
+TXN000170,2025-03-18 08:38:51,2025-03,HDFC Savings,EXPENSE,DR,521.3,Food & Dining,RULE,,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000171,2025-03-18 10:26:30,2025-03,HDFC Savings,EXPENSE,DR,85.64,Transport,RULE,,Uber,Uber payment,UPI,,,N
+TXN000172,2025-03-20 10:24:12,2025-03,SBI Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000173,2025-03-20 13:15:30,2025-03,Paytm Wallet,EXPENSE,DR,226.89,Transport,MANUAL,travel local,Ola,Ola payment,Wallet,,,N
+TXN000174,2025-03-20 21:38:19,2025-03,HDFC Savings,EXPENSE,DR,273.33,Food & Dining,MANUAL,Food & Dining,Swiggy,Swiggy payment,UPI,,,N
+TXN000175,2025-03-21 13:04:50,2025-03,HDFC Savings,EXPENSE,DR,925.53,Health,MANUAL,medical,Apollo Pharmacy,Apollo Pharmacy payment,Unknown,,,N
+TXN000176,2025-03-21 20:08:41,2025-03,SBI Savings,EXPENSE,DR,1027.31,Health,MANUAL,Health,Practo,Practo payment,Debit Card,,,N
+TXN000177,2025-03-22 13:18:46,2025-03,SBI Savings,EXPENSE,DR,455.31,Food & Dining,MANUAL,Food & Dining,Domino's,Domino's payment,UPI,,,N
+TXN000178,2025-03-24 18:58:45,2025-03,HDFC Savings,EXPENSE,DR,910.67,Personal Care,MANUAL,Personal Care,Urban Company,Urban Company payment,UPI,,,N
+TXN000179,2025-03-24 23:50:48,2025-03,ICICI Credit Card,EXPENSE,DR,368.0,Food & Dining,MANUAL,dining,Haldiram's,Haldiram's payment,Credit Card,,,N
+TXN000180,2025-03-25 09:58:11,2025-03,SBI Savings,EXPENSE,DR,730.73,Groceries,MANUAL,grocery,Reliance Fresh,Reliance Fresh payment,Debit Card,,,N
+TXN000181,2025-03-25 10:43:27,2025-03,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0009,N
+TXN000182,2025-03-25 10:43:27,2025-03,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0009,N
+TXN000183,2025-03-25 21:55:40,2025-03,HDFC Savings,EXPENSE,DR,401.39,Transport,MANUAL,transport,Rapido,Rapido payment,UPI,,,N
+TXN000184,2025-03-26 12:33:49,2025-03,ICICI Credit Card,EXPENSE,DR,416.77,Food & Dining,MANUAL,Food and Dining,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000185,2025-03-27 14:01:56,2025-03,HDFC Savings,EXPENSE,DR,695.6,Health,MANUAL,Medicine,Practo,Practo payment,Unknown,,,N
+TXN000186,2025-03-28 17:39:18,2025-03,SBI Savings,EXPENSE,DR,939.69,Groceries,MANUAL,grocery,Blinkit,Blinkit payment,Debit Card,,,N
+TXN000187,2025-03-29 16:28:15,2025-03,HDFC Savings,EXPENSE,DR,845.2,Groceries,MANUAL,grocery,DMart,DMart payment,UPI,,,N
+TXN000188,2025-03-30 12:00:48,2025-03,Cash,EXPENSE,DR,648.22,Uncategorised,DEFAULT,,Gupta Traders,UPI payment,Cash,,,N
+TXN000189,2025-03-30 22:21:22,2025-03,HDFC Savings,EXPENSE,DR,143.59,Food & Dining,MANUAL,food,Chai Point,Chai Point payment,UPI,,,N
+TXN000190,2025-03-31 08:01:22,2025-03,HDFC Savings,EXPENSE,DR,546.07,Food & Dining,MANUAL,FOOD,Zomato,Zomato payment,UPI,,,N
+TXN000191,2025-03-31 09:30:00,2025-03,HDFC Savings,INCOME,CR,68000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Mar 2025,Net Banking,,,N
+TXN000192,2025-03-31 23:58:00,2025-03,SBI Savings,INCOME,CR,559.14,Interest,RULE,,SBI,Savings account interest,Net Banking,,,N
+TXN000193,2025-03-31 23:59:49,2025-03,HDFC Savings,EXPENSE,DR,418.59,Food & Dining,MANUAL,food,Swiggy,Late night order,UPI,,,N
+TXN000194,2025-04-01 00:08:30,2025-04,HDFC Savings,EXPENSE,DR,468.71,Food & Dining,MANUAL,Food & Dining,Zomato,Late night order,UPI,,,N
+TXN000195,2025-04-02 09:00:00,2025-04,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0010,N
+TXN000196,2025-04-02 09:00:00,2025-04,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0010,N
+TXN000197,2025-04-02 11:50:53,2025-04,HDFC Savings,EXPENSE,DR,117.17,Transport,RULE,,Uber,Uber payment,UPI,,,N
+TXN000198,2025-04-02 16:46:49,2025-04,SBI Savings,EXPENSE,DR,1040.81,Groceries,RULE,,BigBasket,BigBasket payment,UPI,,,N
+TXN000199,2025-04-02 20:32:10,2025-04,HDFC Savings,EXPENSE,DR,313.32,Food & Dining,MANUAL,Food & Dining,Zomato,Zomato payment,UPI,,,N
+TXN000200,2025-04-02 22:32:15,2025-04,Paytm Wallet,EXPENSE,DR,143.4,Transport,MANUAL,Transport,Indian Oil,Indian Oil payment,Wallet,,,N
+TXN000201,2025-04-03 10:15:00,2025-04,HDFC Savings,EXPENSE,DR,15000.0,Rent,RULE,,Mr. R.K. Verma,House rent Apr 2025,Net Banking,,,N
+TXN000202,2025-04-03 12:35:23,2025-04,HDFC Savings,EXPENSE,DR,319.07,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000203,2025-04-03 17:33:29,2025-04,HDFC Savings,EXPENSE,DR,987.36,Personal Care,RULE,,Lakme Salon,Lakme Salon payment,UPI,,,N
+TXN000204,2025-04-05 06:00:00,2025-04,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,RULE,,Netflix,Netflix subscription,Credit Card,,,N
+TXN000205,2025-04-05 11:30:00,2025-04,HDFC Savings,TRANSFER,DR,2043.78,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Mar,Net Banking,,TRF-2025-0039,N
+TXN000206,2025-04-05 11:30:00,2025-04,ICICI Credit Card,TRANSFER,CR,2043.78,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Mar,Net Banking,,TRF-2025-0039,N
+TXN000207,2025-04-06 09:24:29,2025-04,HDFC Savings,EXPENSE,DR,502.54,Uncategorised,DEFAULT,,Ramesh Kumar,UPI payment,UPI,,,N
+TXN000208,2025-04-06 14:15:24,2025-04,SBI Savings,EXPENSE,DR,1146.38,Health,MANUAL,medical,Apollo Pharmacy,Apollo Pharmacy payment,UPI,,,N
+TXN000209,2025-04-07 22:32:11,2025-04,Cash,EXPENSE,DR,315.63,Uncategorised,DEFAULT,,Shiv Shakti Enterprises,UPI payment,Cash,,,N
+TXN000210,2025-04-08 10:11:10,2025-04,SBI Savings,EXPENSE,DR,1395.67,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,N
+TXN000211,2025-04-09 06:00:00,2025-04,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000212,2025-04-09 16:30:48,2025-04,Cash,EXPENSE,DR,193.68,Transport,MANUAL,transport,Delhi Metro,Delhi Metro payment,Cash,,,N
+TXN000213,2025-04-09 18:52:06,2025-04,HDFC Savings,EXPENSE,DR,492.0,Groceries,MANUAL,GROCERIES,Blinkit,Blinkit payment,Debit Card,,,N
+TXN000214,2025-04-10 08:26:17,2025-04,HDFC Savings,EXPENSE,DR,156.89,Food & Dining,RULE,,Zomato,Zomato payment,UPI,,,N
+TXN000215,2025-04-10 08:37:55,2025-04,HDFC Savings,EXPENSE,DR,1495.73,Shopping,RULE,,Myntra,Myntra payment,Debit Card,,,N
+TXN000216,2025-04-10 20:40:35,2025-04,Cash,EXPENSE,DR,650.1,Uncategorised,DEFAULT,,Local Vendor,UPI payment,Cash,,,N
+TXN000217,2025-04-10 21:51:04,2025-04,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0011,N
+TXN000218,2025-04-10 21:51:04,2025-04,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0011,N
+TXN000219,2025-04-10 22:48:27,2025-04,SBI Savings,EXPENSE,DR,399.46,Food & Dining,RULE,,Chai Point,Chai Point payment,UPI,,,N
+TXN000220,2025-04-11 21:09:08,2025-04,SBI Savings,EXPENSE,DR,779.9,Uncategorised,DEFAULT,,Gupta Traders,UPI payment,UPI,,,N
+TXN000221,2025-04-12 08:07:29,2025-04,HDFC Savings,EXPENSE,DR,799.0,Utilities,RULE,,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000222,2025-04-12 18:28:04,2025-04,ICICI Credit Card,EXPENSE,DR,562.73,Education,MANUAL,Education,Udemy,Udemy payment,Credit Card,,,N
+TXN000223,2025-04-13 09:36:10,2025-04,ICICI Credit Card,EXPENSE,DR,1192.44,Personal Care,MANUAL,Personal Care,Nykaa,Nykaa payment,Credit Card,,,N
+TXN000224,2025-04-13 14:37:55,2025-04,HDFC Savings,REFUND,CR,1304.53,Shopping,REFUND_ORIGINAL,,Myntra,Partial refund,Debit Card,TXN000215,,N
+TXN000225,2025-04-13 20:00:34,2025-04,Paytm Wallet,EXPENSE,DR,232.43,Transport,MANUAL,Transport,Delhi Metro,Delhi Metro payment,Wallet,,,N
+TXN000226,2025-04-14 22:13:16,2025-04,ICICI Credit Card,EXPENSE,DR,620.67,Food & Dining,MANUAL,dining,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000227,2025-04-15 06:00:00,2025-04,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,MANUAL,Subscriptions,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000228,2025-04-15 15:17:51,2025-04,Paytm Wallet,EXPENSE,DR,166.14,Transport,RULE,,Delhi Metro,Delhi Metro payment,Wallet,,,N
+TXN000229,2025-04-16 08:57:19,2025-04,ICICI Credit Card,EXPENSE,DR,1282.95,Personal Care,MANUAL,personal care,Urban Company,Urban Company payment,Credit Card,,,N
+TXN000230,2025-04-16 09:51:48,2025-04,ICICI Credit Card,EXPENSE,DR,333.81,Food & Dining,MANUAL,Food and Dining,Domino's,Domino's payment,Credit Card,,,N
+TXN000231,2025-04-17 15:58:38,2025-04,HDFC Savings,EXPENSE,DR,120.05,Food & Dining,RULE,,Haldiram's,Haldiram's payment,Debit Card,,,N
+TXN000232,2025-04-17 16:02:45,2025-04,SBI Savings,EXPENSE,DR,273.14,Food & Dining,MANUAL,dining,Domino's,Domino's payment,UPI,,,N
+TXN000233,2025-04-17 16:45:02,2025-04,ICICI Credit Card,EXPENSE,DR,1574.63,Shopping,RULE,,Decathlon,Decathlon payment,Credit Card,,,N
+TXN000234,2025-04-17 18:54:53,2025-04,ICICI Credit Card,EXPENSE,DR,229.96,Food & Dining,MANUAL,dining,Chai Point,Chai Point payment,Credit Card,,,N
+TXN000235,2025-04-19 14:09:55,2025-04,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0012,N
+TXN000236,2025-04-19 14:09:55,2025-04,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0012,N
+TXN000237,2025-04-19 19:00:28,2025-04,HDFC Savings,EXPENSE,DR,314.81,Groceries,MANUAL,GROCERIES,BigBasket,BigBasket payment,UPI,,,N
+TXN000238,2025-04-19 22:20:20,2025-04,Cash,EXPENSE,DR,302.47,Transport,MANUAL,Cab,Ola,Ola payment,Cash,,,N
+TXN000239,2025-04-20 22:04:14,2025-04,HDFC Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000240,2025-04-21 10:38:28,2025-04,HDFC Savings,EXPENSE,DR,56.73,Transport,MANUAL,Transport,Ola,Ola payment,UPI,,,N
+TXN000241,2025-04-22 13:05:28,2025-04,SBI Savings,EXPENSE,DR,317.15,Groceries,MANUAL,Grocery,Blinkit,Blinkit payment,Debit Card,,,N
+TXN000242,2025-04-22 14:01:43,2025-04,HDFC Savings,EXPENSE,DR,261.4,Groceries,MANUAL,Grocery,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000243,2025-04-22 22:35:32,2025-04,Cash,EXPENSE,DR,174.33,Transport,MANUAL,Cab,Ola,Ola payment,Cash,,,N
+TXN000244,2025-04-23 10:33:24,2025-04,HDFC Savings,EXPENSE,DR,402.26,Food & Dining,RULE,,Chai Point,Chai Point payment,UPI,,,N
+TXN000245,2025-04-25 15:50:00,2025-04,HDFC Savings,EXPENSE,DR,879.84,Groceries,MANUAL,Groceries,DMart,DMart payment,UPI,,,N
+TXN000246,2025-04-26 11:34:09,2025-04,HDFC Savings,EXPENSE,DR,504.31,Groceries,MANUAL,Groceries,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000247,2025-04-28 12:07:24,2025-04,Paytm Wallet,EXPENSE,DR,433.73,Transport,RULE,,Indian Oil,Indian Oil payment,Wallet,,,N
+TXN000248,2025-04-28 21:45:02,2025-04,ICICI Credit Card,REFUND,CR,1574.63,Shopping,REFUND_ORIGINAL,,Decathlon,Refund - order cancelled,Credit Card,TXN000233,,N
+TXN000249,2025-04-29 17:19:03,2025-04,ICICI Credit Card,EXPENSE,DR,124.96,Food & Dining,MANUAL,food,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000250,2025-04-29 17:36:51,2025-04,HDFC Savings,EXPENSE,DR,545.4,Groceries,MANUAL,Grocery,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000251,2025-04-29 18:28:56,2025-04,ICICI Credit Card,EXPENSE,DR,561.47,Food & Dining,MANUAL,Food and Dining,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000252,2025-04-30 09:30:00,2025-04,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Apr 2025,Net Banking,,,N
+TXN000253,2025-04-30 23:54:30,2025-04,HDFC Savings,EXPENSE,DR,577.29,Food & Dining,MANUAL,FOOD,Swiggy,Late night order,UPI,,,N
+TXN000254,2025-05-01 00:02:19,2025-05,HDFC Savings,EXPENSE,DR,351.16,Food & Dining,MANUAL,Food and Dining,Zomato,Late night order,UPI,,,N
+TXN000255,2025-05-01 16:42:23,2025-05,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0015,N
+TXN000256,2025-05-01 16:42:23,2025-05,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0015,N
+TXN000257,2025-05-01 21:00:40,2025-05,ICICI Credit Card,EXPENSE,DR,1950.57,Shopping,RULE,,Croma,Croma payment,Credit Card,,,N
+TXN000258,2025-05-02 09:00:00,2025-05,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0013,N
+TXN000259,2025-05-02 09:00:00,2025-05,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0013,N
+TXN000260,2025-05-03 10:15:00,2025-05,HDFC Savings,EXPENSE,DR,15000.0,Rent,MANUAL,Rent,Mr. R.K. Verma,House rent May 2025,Net Banking,,,N
+TXN000261,2025-05-03 14:20:11,2025-05,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0014,N
+TXN000262,2025-05-03 14:20:11,2025-05,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0014,N
+TXN000263,2025-05-03 18:31:23,2025-05,HDFC Savings,EXPENSE,DR,1310.58,Health,MANUAL,Medicine,Apollo Pharmacy,Apollo Pharmacy payment,Debit Card,,,N
+TXN000264,2025-05-03 21:15:07,2025-05,HDFC Savings,EXPENSE,DR,622.49,Uncategorised,DEFAULT,,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000265,2025-05-04 11:50:58,2025-05,HDFC Savings,EXPENSE,DR,260.51,Food & Dining,RULE,,McDonald's,McDonald's payment,UPI,,,N
+TXN000266,2025-05-05 06:00:00,2025-05,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000267,2025-05-05 11:30:00,2025-05,HDFC Savings,TRANSFER,DR,5805.99,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Apr,Net Banking,,TRF-2025-0040,N
+TXN000268,2025-05-05 11:30:00,2025-05,ICICI Credit Card,TRANSFER,CR,5805.99,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Apr,Net Banking,,TRF-2025-0040,N
+TXN000269,2025-05-05 13:29:47,2025-05,HDFC Savings,EXPENSE,DR,381.86,Food & Dining,MANUAL,dining,Starbucks,Starbucks payment,Debit Card,,,N
+TXN000270,2025-05-06 08:45:55,2025-05,ICICI Credit Card,EXPENSE,DR,500.65,Food & Dining,RULE,,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000271,2025-05-06 13:55:05,2025-05,Cash,EXPENSE,DR,340.47,Transport,RULE,,Rapido,Rapido payment,Cash,,,N
+TXN000272,2025-05-06 15:32:51,2025-05,HDFC Savings,EXPENSE,DR,336.73,Groceries,RULE,,BigBasket,BigBasket payment,UPI,,,N
+TXN000273,2025-05-06 15:50:27,2025-05,Cash,EXPENSE,DR,309.16,Uncategorised,MANUAL,others,Shiv Shakti Enterprises,UPI payment,Cash,,,N
+TXN000274,2025-05-07 19:43:46,2025-05,HDFC Savings,EXPENSE,DR,188.41,Uncategorised,DEFAULT,,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000275,2025-05-08 07:06:06,2025-05,HDFC Savings,EXPENSE,DR,2964.34,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,N
+TXN000276,2025-05-08 10:45:55,2025-05,ICICI Credit Card,REFUND,CR,500.65,Food & Dining,REFUND_ORIGINAL,,Swiggy,Refund - order cancelled,Credit Card,TXN000270,,N
+TXN000277,2025-05-08 21:19:44,2025-05,HDFC Savings,EXPENSE,DR,48.64,Transport,MANUAL,Cab,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000278,2025-05-09 06:00:00,2025-05,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000279,2025-05-10 21:55:44,2025-05,Cash,EXPENSE,DR,311.46,Transport,RULE,,Indian Oil,Indian Oil payment,Cash,,,N
+TXN000280,2025-05-11 16:26:38,2025-05,ICICI Credit Card,EXPENSE,DR,432.46,Food & Dining,MANUAL,dining,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000281,2025-05-11 20:28:56,2025-05,ICICI Credit Card,REFUND,CR,264.42,Food & Dining,REFUND_ORIGINAL,,Swiggy,Partial refund,Credit Card,TXN000251,,N
+TXN000282,2025-05-12 21:33:07,2025-05,HDFC Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000283,2025-05-12 23:35:46,2025-05,HDFC Savings,EXPENSE,DR,113.48,Transport,MANUAL,Transport,Uber,Uber payment,UPI,,,N
+TXN000284,2025-05-14 09:41:23,2025-05,Cash,EXPENSE,DR,527.72,Uncategorised,DEFAULT,,Ramesh Kumar,UPI payment,Cash,,,N
+TXN000285,2025-05-15 06:00:00,2025-05,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,MANUAL,Subscriptions,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000286,2025-05-15 11:00:21,2025-05,HDFC Savings,EXPENSE,DR,782.25,Uncategorised,DEFAULT,,Gupta Traders,UPI payment,UPI,,,N
+TXN000287,2025-05-15 16:39:02,2025-05,Paytm Wallet,EXPENSE,DR,208.14,Food & Dining,RULE,,Zomato,Zomato payment,Wallet,,,N
+TXN000288,2025-05-15 21:41:47,2025-05,ICICI Credit Card,EXPENSE,DR,345.44,Food & Dining,RULE,,Zomato,Zomato payment,Credit Card,,,N
+TXN000289,2025-05-16 12:39:19,2025-05,ICICI Credit Card,EXPENSE,DR,5908.15,Travel,MANUAL,travel,IRCTC,IRCTC payment,Credit Card,,,N
+TXN000290,2025-05-16 23:36:36,2025-05,ICICI Credit Card,EXPENSE,DR,2336.07,Shopping,MANUAL,Shopping,Myntra,Myntra payment,Credit Card,,,N
+TXN000291,2025-05-19 08:22:12,2025-05,Cash,EXPENSE,DR,201.78,Transport,RULE,,Ola,Ola payment,Cash,,,N
+TXN000292,2025-05-20 18:47:08,2025-05,SBI Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000293,2025-05-21 16:19:41,2025-05,ICICI Credit Card,EXPENSE,DR,520.95,Food & Dining,MANUAL,Food and Dining,Zomato,Zomato payment,Credit Card,,,N
+TXN000294,2025-05-22 09:29:11,2025-05,ICICI Credit Card,EXPENSE,DR,369.94,Food & Dining,MANUAL,dining,Starbucks,Starbucks payment,Credit Card,,,N
+TXN000295,2025-05-22 22:41:47,2025-05,ICICI Credit Card,EXPENSE,DR,4334.94,Travel,RULE,,MakeMyTrip,MakeMyTrip payment,Credit Card,,,N
+TXN000296,2025-05-23 19:39:19,2025-05,ICICI Credit Card,REFUND,CR,5908.15,Travel,REFUND_ORIGINAL,,IRCTC,Refund - order cancelled,Credit Card,TXN000289,,N
+TXN000297,2025-05-24 21:23:17,2025-05,HDFC Savings,EXPENSE,DR,308.56,Transport,MANUAL,Transport,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000298,2025-05-24 22:26:55,2025-05,ICICI Credit Card,EXPENSE,DR,2206.42,Shopping,MANUAL,Shopping,Ajio,Ajio payment,Credit Card,,,N
+TXN000299,2025-05-25 08:55:25,2025-05,HDFC Savings,EXPENSE,DR,446.35,Entertainment,RULE,,PVR Cinemas,PVR Cinemas payment,UPI,,,N
+TXN000300,2025-05-26 08:58:37,2025-05,SBI Savings,EXPENSE,DR,41.67,Transport,MANUAL,Transport,Rapido,Rapido payment,UPI,,,N
+TXN000301,2025-05-26 09:50:41,2025-05,HDFC Savings,EXPENSE,DR,596.74,Food & Dining,MANUAL,FOOD,Domino's,Domino's payment,UPI,,,N
+TXN000302,2025-05-26 16:57:37,2025-05,HDFC Savings,EXPENSE,DR,267.67,Groceries,MANUAL,Groceries,Zepto,Zepto payment,Debit Card,,,N
+TXN000303,2025-05-27 15:53:35,2025-05,HDFC Savings,EXPENSE,DR,368.32,Food & Dining,MANUAL,food,Chai Point,Chai Point payment,UPI,,,N
+TXN000304,2025-05-27 21:51:41,2025-05,SBI Savings,EXPENSE,DR,435.66,Transport,MANUAL,travel local,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000305,2025-05-27 23:52:41,2025-05,ICICI Credit Card,EXPENSE,DR,699.49,Groceries,RULE,,DMart,DMart payment,Credit Card,,,N
+TXN000306,2025-05-30 09:20:31,2025-05,ICICI Credit Card,EXPENSE,DR,639.34,Food & Dining,MANUAL,Food & Dining,Chai Point,Chai Point payment,Credit Card,,,N
+TXN000307,2025-05-30 09:30:00,2025-05,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit May 2025,Net Banking,,,N
+TXN000308,2025-05-30 14:11:34,2025-05,SBI Savings,EXPENSE,DR,208.9,Food & Dining,RULE,,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000309,2025-05-30 18:15:06,2025-05,HDFC Savings,EXPENSE,DR,2848.46,Shopping,MANUAL,SHOPPING,Ajio,Ajio payment,Debit Card,,,N
+TXN000310,2025-05-30 19:58:42,2025-05,HDFC Savings,EXPENSE,DR,433.94,Transport,MANUAL,Transport,Rapido,Rapido payment,UPI,,,N
+TXN000311,2025-05-30 23:16:37,2025-05,HDFC Savings,EXPENSE,DR,286.4,Transport,RULE,,Rapido,Rapido payment,UPI,,,N
+TXN000312,2025-05-31 05:41:47,2025-05,ICICI Credit Card,REFUND,CR,4334.94,Travel,REFUND_ORIGINAL,,MakeMyTrip,Refund - order cancelled,Credit Card,TXN000295,,N
+TXN000313,2025-05-31 20:06:46,2025-05,HDFC Savings,EXPENSE,DR,621.05,Personal Care,MANUAL,salon,Nykaa,Nykaa payment,UPI,,,N
+TXN000314,2025-05-31 23:40:49,2025-05,SBI Savings,EXPENSE,DR,347.1,Food & Dining,MANUAL,Food and Dining,Swiggy,Late night order,UPI,,,N
+TXN000315,2025-06-01 00:12:25,2025-06,HDFC Savings,EXPENSE,DR,350.84,Food & Dining,RULE,,Zomato,Late night order,UPI,,,N
+TXN000316,2025-06-02 09:00:00,2025-06,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0016,N
+TXN000317,2025-06-02 09:00:00,2025-06,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0016,N
+TXN000318,2025-06-02 09:55:09,2025-06,ICICI Credit Card,EXPENSE,DR,325.5,Food & Dining,MANUAL,Food & Dining,Haldiram's,Haldiram's payment,Credit Card,,,N
+TXN000319,2025-06-02 17:07:34,2025-06,HDFC Savings,EXPENSE,DR,381.14,Transport,MANUAL,Cab,Rapido,Rapido payment,UPI,,,N
+TXN000320,2025-06-02 21:10:48,2025-06,SBI Savings,EXPENSE,DR,144.02,Uncategorised,DEFAULT,,Shiv Shakti Enterprises,UPI payment,UPI,,,N
+TXN000321,2025-06-03 10:15:00,2025-06,HDFC Savings,EXPENSE,DR,15000.0,Rent,MANUAL,Rent,Mr. R.K. Verma,House rent Jun 2025,Net Banking,,,N
+TXN000322,2025-06-03 18:35:32,2025-06,HDFC Savings,EXPENSE,DR,176.53,Transport,MANUAL,Transport,Ola,Ola payment,UPI,,,N
+TXN000323,2025-06-04 09:54:20,2025-06,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0017,N
+TXN000324,2025-06-04 09:54:20,2025-06,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0017,N
+TXN000325,2025-06-04 17:23:22,2025-06,HDFC Savings,EXPENSE,DR,687.93,Groceries,MANUAL,Groceries,BigBasket,BigBasket payment,UPI,,,N
+TXN000326,2025-06-04 18:22:30,2025-06,HDFC Savings,EXPENSE,DR,978.42,Groceries,MANUAL,Grocery,Zepto,Zepto payment,UPI,,,N
+TXN000327,2025-06-05 06:00:00,2025-06,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000328,2025-06-05 08:23:00,2025-06,HDFC Savings,EXPENSE,DR,312.39,Food & Dining,MANUAL,FOOD,Starbucks,Starbucks payment,UPI,,,N
+TXN000329,2025-06-05 11:30:00,2025-06,HDFC Savings,TRANSFER,DR,10133.26,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment May,Net Banking,,TRF-2025-0041,N
+TXN000330,2025-06-05 11:30:00,2025-06,ICICI Credit Card,TRANSFER,CR,10133.26,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment May,Net Banking,,TRF-2025-0041,N
+TXN000331,2025-06-05 17:14:04,2025-06,ICICI Credit Card,EXPENSE,DR,477.98,Food & Dining,MANUAL,Food and Dining,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000332,2025-06-05 17:28:32,2025-06,ICICI Credit Card,EXPENSE,DR,276.97,Food & Dining,RULE,,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000333,2025-06-05 21:35:48,2025-06,Paytm Wallet,EXPENSE,DR,447.68,Transport,RULE,,Uber,Uber payment,Wallet,,,N
+TXN000334,2025-06-07 15:54:26,2025-06,ICICI Credit Card,EXPENSE,DR,436.18,Food & Dining,MANUAL,food,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000335,2025-06-08 09:28:55,2025-06,SBI Savings,EXPENSE,DR,3215.49,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,Y
+TXN000336,2025-06-09 06:00:00,2025-06,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000337,2025-06-12 07:25:48,2025-06,SBI Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,Unknown,,,N
+TXN000338,2025-06-12 20:25:51,2025-06,ICICI Credit Card,EXPENSE,DR,620.69,Food & Dining,RULE,,Domino's,Domino's payment,Credit Card,,,N
+TXN000339,2025-06-13 13:28:15,2025-06,HDFC Savings,EXPENSE,DR,346.35,Food & Dining,RULE,,Chai Point,Chai Point payment,UPI,,,N
+TXN000340,2025-06-13 14:05:53,2025-06,HDFC Savings,EXPENSE,DR,150.82,Food & Dining,RULE,,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000341,2025-06-13 17:30:18,2025-06,SBI Savings,INCOME,CR,6000.0,Freelance,MANUAL,Freelance,Upwork,Freelance project payment,Net Banking,,,N
+TXN000342,2025-06-13 20:16:42,2025-06,HDFC Savings,EXPENSE,DR,542.3,Personal Care,RULE,,Nykaa,Nykaa payment,UPI,,,N
+TXN000343,2025-06-14 16:09:18,2025-06,Cash,EXPENSE,DR,150.32,Transport,MANUAL,travel local,Delhi Metro,Delhi Metro payment,Cash,,,N
+TXN000344,2025-06-14 18:48:05,2025-06,HDFC Savings,EXPENSE,DR,716.92,Uncategorised,MANUAL,Misc,Gupta Traders,UPI payment,UPI,,,N
+TXN000345,2025-06-14 20:28:49,2025-06,ICICI Credit Card,EXPENSE,DR,735.85,Entertainment,RULE,,PVR Cinemas,PVR Cinemas payment,Credit Card,,,N
+TXN000346,2025-06-15 06:00:00,2025-06,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,MANUAL,Subscriptions,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000347,2025-06-15 11:48:17,2025-06,HDFC Savings,EXPENSE,DR,655.66,Personal Care,MANUAL,personal care,Nykaa,Nykaa payment,UPI,,,N
+TXN000348,2025-06-15 16:28:45,2025-06,HDFC Savings,EXPENSE,DR,1464.82,Personal Care,MANUAL,Personal Care,Urban Company,Urban Company payment,UPI,,,N
+TXN000349,2025-06-15 19:58:33,2025-06,HDFC Savings,EXPENSE,DR,283.64,Uncategorised,DEFAULT,,Shiv Shakti Enterprises,UPI payment,UPI,,,N
+TXN000350,2025-06-15 20:29:24,2025-06,HDFC Savings,EXPENSE,DR,174.75,Transport,RULE,,Uber,Uber payment,UPI,,,N
+TXN000351,2025-06-15 21:10:44,2025-06,ICICI Credit Card,EXPENSE,DR,779.56,Entertainment,MANUAL,movies,BookMyShow,BookMyShow payment,Credit Card,,,N
+TXN000352,2025-06-17 16:12:22,2025-06,HDFC Savings,EXPENSE,DR,414.6,Food & Dining,RULE,,Domino's,Domino's payment,UPI,,,N
+TXN000353,2025-06-17 19:58:07,2025-06,HDFC Savings,EXPENSE,DR,65.2,Uncategorised,MANUAL,Misc,Local Vendor,UPI payment,UPI,,,N
+TXN000354,2025-06-18 12:11:40,2025-06,HDFC Savings,EXPENSE,DR,956.66,Groceries,RULE,,BigBasket,BigBasket payment,UPI,,,N
+TXN000355,2025-06-18 13:40:51,2025-06,HDFC Savings,EXPENSE,DR,371.86,Transport,MANUAL,Transport,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000356,2025-06-18 21:40:51,2025-06,SBI Savings,EXPENSE,DR,679.42,Personal Care,MANUAL,personal care,Lakme Salon,Lakme Salon payment,UPI,,,N
+TXN000357,2025-06-19 10:15:35,2025-06,Paytm Wallet,EXPENSE,DR,421.98,Transport,RULE,,Rapido,Rapido payment,Wallet,,,N
+TXN000358,2025-06-19 13:14:19,2025-06,ICICI Credit Card,EXPENSE,DR,351.8,Personal Care,RULE,,Nykaa,Nykaa payment,Credit Card,,,N
+TXN000359,2025-06-19 13:28:38,2025-06,ICICI Credit Card,EXPENSE,DR,182.33,Food & Dining,MANUAL,FOOD,Starbucks,Starbucks payment,Credit Card,,,N
+TXN000360,2025-06-19 17:32:04,2025-06,ICICI Credit Card,EXPENSE,DR,1636.43,Shopping,RULE,,Flipkart,Flipkart payment,Unknown,,,N
+TXN000361,2025-06-19 19:15:05,2025-06,HDFC Savings,EXPENSE,DR,208.51,Food & Dining,MANUAL,Food and Dining,Haldiram's,Haldiram's payment,Debit Card,,,N
+TXN000362,2025-06-20 09:39:24,2025-06,HDFC Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000363,2025-06-20 16:36:20,2025-06,SBI Savings,EXPENSE,DR,322.74,Entertainment,RULE,,BookMyShow,BookMyShow payment,UPI,,,N
+TXN000364,2025-06-21 14:36:57,2025-06,HDFC Savings,EXPENSE,DR,628.7,Food & Dining,RULE,,McDonald's,McDonald's payment,UPI,,,N
+TXN000365,2025-06-21 16:21:32,2025-06,HDFC Savings,EXPENSE,DR,519.48,Food & Dining,MANUAL,dining,Chai Point,Chai Point payment,UPI,,,N
+TXN000366,2025-06-22 14:36:39,2025-06,HDFC Savings,EXPENSE,DR,362.77,Food & Dining,MANUAL,food,McDonald's,McDonald's payment,Debit Card,,,N
+TXN000367,2025-06-22 19:21:13,2025-06,HDFC Savings,EXPENSE,DR,670.45,Groceries,RULE,,DMart,DMart payment,UPI,,,N
+TXN000368,2025-06-23 15:03:04,2025-06,ICICI Credit Card,EXPENSE,DR,436.98,Entertainment,MANUAL,entertainment,PVR Cinemas,PVR Cinemas payment,Credit Card,,,N
+TXN000369,2025-06-23 20:10:57,2025-06,Cash,EXPENSE,DR,172.99,Uncategorised,DEFAULT,,Sharma General Store,UPI payment,Cash,,,N
+TXN000370,2025-06-26 09:24:50,2025-06,SBI Savings,EXPENSE,DR,283.87,Food & Dining,MANUAL,Food and Dining,Swiggy,Swiggy payment,UPI,,,N
+TXN000371,2025-06-26 15:11:13,2025-06,Paytm Wallet,EXPENSE,DR,429.19,Transport,MANUAL,Transport,Delhi Metro,Delhi Metro payment,Wallet,,,N
+TXN000372,2025-06-26 18:05:45,2025-06,HDFC Savings,EXPENSE,DR,805.08,Personal Care,RULE,,Nykaa,Nykaa payment,UPI,,,N
+TXN000373,2025-06-27 09:22:51,2025-06,ICICI Credit Card,EXPENSE,DR,253.75,Food & Dining,MANUAL,food,Starbucks,Starbucks payment,Credit Card,,,N
+TXN000374,2025-06-27 10:07:54,2025-06,HDFC Savings,EXPENSE,DR,41.11,Transport,RULE,,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000375,2025-06-27 13:42:34,2025-06,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0018,N
+TXN000376,2025-06-27 13:42:34,2025-06,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0018,N
+TXN000377,2025-06-28 10:26:08,2025-06,HDFC Savings,EXPENSE,DR,216.62,Uncategorised,MANUAL,misc,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000378,2025-06-28 13:56:09,2025-06,ICICI Credit Card,EXPENSE,DR,609.64,Food & Dining,RULE,,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000379,2025-06-28 21:17:21,2025-06,HDFC Savings,EXPENSE,DR,715.66,Groceries,MANUAL,GROCERIES,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000380,2025-06-29 11:03:01,2025-06,ICICI Credit Card,EXPENSE,DR,1740.1,Shopping,MANUAL,Shopping,Amazon,Amazon payment,Credit Card,,,N
+TXN000381,2025-06-29 11:34:28,2025-06,Paytm Wallet,EXPENSE,DR,405.65,Food & Dining,RULE,,Zomato,Zomato payment,Wallet,,,N
+TXN000382,2025-06-29 12:22:47,2025-06,Paytm Wallet,EXPENSE,DR,371.6,Food & Dining,RULE,,Domino's,Domino's payment,Wallet,,,N
+TXN000383,2025-06-30 09:30:00,2025-06,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Jun 2025,Net Banking,,,N
+TXN000384,2025-06-30 18:39:23,2025-06,ICICI Credit Card,EXPENSE,DR,468.49,Food & Dining,RULE,,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000385,2025-06-30 23:48:17,2025-06,HDFC Savings,EXPENSE,DR,488.49,Food & Dining,MANUAL,Food & Dining,Swiggy,Late night order,UPI,,,N
+TXN000386,2025-06-30 23:58:00,2025-06,SBI Savings,INCOME,CR,357.92,Interest,RULE,,SBI,Savings account interest,Net Banking,,,N
+TXN000387,2025-07-01 00:02:06,2025-07,HDFC Savings,EXPENSE,DR,405.32,Food & Dining,MANUAL,FOOD,Zomato,Late night order,UPI,,,N
+TXN000388,2025-07-01 10:54:55,2025-07,Cash,EXPENSE,DR,392.41,Transport,MANUAL,Transport,Ola,Ola payment,Cash,,,N
+TXN000389,2025-07-01 18:04:18,2025-07,SBI Savings,EXPENSE,DR,479.51,Food & Dining,MANUAL,FOOD,Domino's,Domino's payment,UPI,,,N
+TXN000390,2025-07-02 09:00:00,2025-07,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0019,N
+TXN000391,2025-07-02 09:00:00,2025-07,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0019,N
+TXN000392,2025-07-02 09:59:23,2025-07,HDFC Savings,EXPENSE,DR,419.88,Groceries,RULE,,BigBasket,BigBasket payment,Debit Card,,,N
+TXN000393,2025-07-03 10:15:00,2025-07,HDFC Savings,EXPENSE,DR,15000.0,Rent,RULE,,Mr. R.K. Verma,House rent Jul 2025,Net Banking,,,N
+TXN000394,2025-07-03 15:46:33,2025-07,HDFC Savings,EXPENSE,DR,389.77,Food & Dining,RULE,,Starbucks,Starbucks payment,Debit Card,,,N
+TXN000395,2025-07-03 20:10:26,2025-07,HDFC Savings,EXPENSE,DR,127.89,Transport,RULE,,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000396,2025-07-03 21:19:03,2025-07,SBI Savings,EXPENSE,DR,138.87,Food & Dining,MANUAL,food,Swiggy,Swiggy payment,UPI,,,N
+TXN000397,2025-07-04 11:01:53,2025-07,Paytm Wallet,EXPENSE,DR,408.82,Transport,MANUAL,travel local,Rapido,Rapido payment,Wallet,,,N
+TXN000398,2025-07-05 06:00:00,2025-07,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000399,2025-07-05 11:24:54,2025-07,HDFC Savings,EXPENSE,DR,418.49,Groceries,RULE,,DMart,DMart payment,UPI,,,N
+TXN000400,2025-07-05 11:30:00,2025-07,HDFC Savings,TRANSFER,DR,10229.25,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Jun,Net Banking,,TRF-2025-0042,N
+TXN000401,2025-07-05 11:30:00,2025-07,ICICI Credit Card,TRANSFER,CR,10229.25,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Jun,Net Banking,,TRF-2025-0042,N
+TXN000402,2025-07-05 18:36:43,2025-07,ICICI Credit Card,EXPENSE,DR,565.96,Food & Dining,MANUAL,FOOD,Starbucks,Starbucks payment,Credit Card,,,N
+TXN000403,2025-07-06 07:34:28,2025-07,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0020,N
+TXN000404,2025-07-06 07:34:28,2025-07,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0020,N
+TXN000405,2025-07-07 09:07:06,2025-07,Cash,EXPENSE,DR,153.71,Uncategorised,DEFAULT,,Shiv Shakti Enterprises,UPI payment,Cash,,,N
+TXN000406,2025-07-07 09:51:55,2025-07,ICICI Credit Card,EXPENSE,DR,936.19,Groceries,MANUAL,GROCERIES,Zepto,Zepto payment,Credit Card,,,N
+TXN000407,2025-07-07 21:26:42,2025-07,HDFC Savings,EXPENSE,DR,806.27,Groceries,RULE,,BigBasket,BigBasket payment,UPI,,,N
+TXN000408,2025-07-07 23:57:46,2025-07,HDFC Savings,EXPENSE,DR,177.78,Transport,MANUAL,Cab,Rapido,Rapido payment,UPI,,,N
+TXN000409,2025-07-08 12:57:34,2025-07,SBI Savings,EXPENSE,DR,2692.61,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,N
+TXN000410,2025-07-09 06:00:00,2025-07,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000411,2025-07-09 14:48:07,2025-07,ICICI Credit Card,EXPENSE,DR,1579.9,Shopping,RULE,,Myntra,Myntra payment,Credit Card,,,N
+TXN000412,2025-07-09 16:12:15,2025-07,HDFC Savings,EXPENSE,DR,331.84,Transport,RULE,,Ola,Ola payment,UPI,,,N
+TXN000413,2025-07-09 18:35:48,2025-07,ICICI Credit Card,EXPENSE,DR,464.35,Personal Care,RULE,,Nykaa,Nykaa payment,Credit Card,,,N
+TXN000414,2025-07-09 22:08:08,2025-07,HDFC Savings,EXPENSE,DR,444.48,Transport,MANUAL,Cab,Rapido,Rapido payment,UPI,,,N
+TXN000415,2025-07-10 12:39:47,2025-07,HDFC Savings,EXPENSE,DR,446.51,Transport,MANUAL,Cab,Uber,Uber payment,UPI,,,N
+TXN000416,2025-07-11 08:22:22,2025-07,HDFC Savings,EXPENSE,DR,438.91,Transport,MANUAL,transport,Uber,Uber payment,UPI,,,N
+TXN000417,2025-07-11 08:58:00,2025-07,Paytm Wallet,EXPENSE,DR,354.7,Food & Dining,MANUAL,Food & Dining,Chai Point,Chai Point payment,Wallet,,,N
+TXN000418,2025-07-11 09:46:54,2025-07,HDFC Savings,EXPENSE,DR,168.35,Transport,RULE,,Rapido,Rapido payment,UPI,,,N
+TXN000419,2025-07-11 13:34:22,2025-07,HDFC Savings,EXPENSE,DR,420.58,Shopping,MANUAL,SHOPPING,Decathlon,Decathlon payment,UPI,,,N
+TXN000420,2025-07-11 15:11:13,2025-07,HDFC Savings,EXPENSE,DR,824.35,Health,RULE,,Practo,Practo payment,UPI,,,N
+TXN000421,2025-07-11 15:24:50,2025-07,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0021,N
+TXN000422,2025-07-11 15:24:50,2025-07,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0021,N
+TXN000423,2025-07-11 16:44:30,2025-07,HDFC Savings,EXPENSE,DR,645.98,Uncategorised,DEFAULT,,Ramesh Kumar,UPI payment,UPI,,,N
+TXN000424,2025-07-12 11:46:50,2025-07,SBI Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000425,2025-07-12 19:28:51,2025-07,HDFC Savings,EXPENSE,DR,933.59,Groceries,MANUAL,Groceries,BigBasket,BigBasket payment,UPI,,,N
+TXN000426,2025-07-13 12:16:07,2025-07,HDFC Savings,EXPENSE,DR,326.19,Transport,MANUAL,transport,Rapido,Rapido payment,UPI,,,N
+TXN000427,2025-07-13 15:34:22,2025-07,HDFC Savings,REFUND,CR,420.58,Shopping,REFUND_ORIGINAL,,Decathlon,Refund - order cancelled,UPI,TXN000419,,N
+TXN000428,2025-07-13 15:48:07,2025-07,ICICI Credit Card,REFUND,CR,1579.9,Shopping,REFUND_ORIGINAL,,Myntra,Refund - order cancelled,Credit Card,TXN000411,,N
+TXN000429,2025-07-14 12:57:27,2025-07,HDFC Savings,EXPENSE,DR,1263.77,Personal Care,MANUAL,Personal Care,Nykaa,Nykaa payment,UPI,,,N
+TXN000430,2025-07-14 16:20:05,2025-07,ICICI Credit Card,REFUND,CR,1299.0,Shopping,RULE,,Myntra,Refund received,Credit Card,,,N
+TXN000431,2025-07-15 06:00:00,2025-07,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,RULE,,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000432,2025-07-15 13:10:38,2025-07,SBI Savings,EXPENSE,DR,372.6,Food & Dining,MANUAL,Food & Dining,Domino's,Domino's payment,UPI,,,N
+TXN000433,2025-07-15 19:49:11,2025-07,ICICI Credit Card,EXPENSE,DR,623.58,Entertainment,RULE,,Smaaash,Smaaash payment,Credit Card,,,N
+TXN000434,2025-07-15 22:40:43,2025-07,HDFC Savings,EXPENSE,DR,647.55,Food & Dining,MANUAL,FOOD,Domino's,Domino's payment,UPI,,,N
+TXN000435,2025-07-17 08:17:10,2025-07,ICICI Credit Card,EXPENSE,DR,1540.28,Shopping,MANUAL,SHOPPING,Decathlon,Decathlon payment,Credit Card,,,N
+TXN000436,2025-07-17 12:34:16,2025-07,Cash,EXPENSE,DR,104.26,Transport,RULE,,Ola,Ola payment,Cash,,,N
+TXN000437,2025-07-17 14:16:55,2025-07,Cash,EXPENSE,DR,70.22,Transport,RULE,,Delhi Metro,Delhi Metro payment,Cash,,,N
+TXN000438,2025-07-17 16:40:02,2025-07,HDFC Savings,EXPENSE,DR,800.58,Groceries,MANUAL,GROCERIES,DMart,DMart payment,UPI,,,N
+TXN000439,2025-07-19 21:08:09,2025-07,HDFC Savings,EXPENSE,DR,207.7,Personal Care,MANUAL,personal care,Lakme Salon,Lakme Salon payment,UPI,,,N
+TXN000440,2025-07-20 16:19:15,2025-07,SBI Savings,EXPENSE,DR,311.44,Transport,RULE,,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000441,2025-07-20 20:10:08,2025-07,SBI Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000442,2025-07-21 09:42:20,2025-07,Paytm Wallet,EXPENSE,DR,348.8,Transport,MANUAL,Cab,Uber,Uber payment,Wallet,,,N
+TXN000443,2025-07-21 11:53:18,2025-07,Cash,EXPENSE,DR,170.97,Transport,MANUAL,Cab,Delhi Metro,Delhi Metro payment,Cash,,,N
+TXN000444,2025-07-21 13:55:19,2025-07,HDFC Savings,EXPENSE,DR,222.71,Personal Care,RULE,,Lakme Salon,Lakme Salon payment,UPI,,,N
+TXN000445,2025-07-21 14:49:24,2025-07,ICICI Credit Card,EXPENSE,DR,1137.13,Shopping,MANUAL,shopping,Decathlon,Decathlon payment,Credit Card,,,N
+TXN000446,2025-07-22 14:38:07,2025-07,HDFC Savings,EXPENSE,DR,561.92,Food & Dining,MANUAL,Food & Dining,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000447,2025-07-23 11:18:23,2025-07,SBI Savings,EXPENSE,DR,688.5,Health,MANUAL,Medicine,Practo,Practo payment,Debit Card,,,N
+TXN000448,2025-07-23 12:15:44,2025-07,HDFC Savings,EXPENSE,DR,153.35,Transport,MANUAL,Transport,Ola,Ola payment,UPI,,,N
+TXN000449,2025-07-24 20:04:07,2025-07,HDFC Savings,EXPENSE,DR,862.16,Groceries,RULE,,Blinkit,Blinkit payment,Debit Card,,,N
+TXN000450,2025-07-25 15:39:27,2025-07,Paytm Wallet,EXPENSE,DR,351.87,Food & Dining,RULE,,Chai Point,Chai Point payment,Wallet,,,N
+TXN000451,2025-07-25 16:17:10,2025-07,ICICI Credit Card,REFUND,CR,1540.28,Shopping,REFUND_ORIGINAL,,Decathlon,Refund - order cancelled,Credit Card,TXN000435,,N
+TXN000452,2025-07-26 12:54:04,2025-07,ICICI Credit Card,EXPENSE,DR,884.36,Groceries,MANUAL,grocery,Blinkit,Blinkit payment,Credit Card,,,N
+TXN000453,2025-07-26 21:11:38,2025-07,HDFC Savings,EXPENSE,DR,783.64,Groceries,MANUAL,GROCERIES,Zepto,Zepto payment,UPI,,,N
+TXN000454,2025-07-28 11:18:31,2025-07,Cash,EXPENSE,DR,208.11,Transport,MANUAL,transport,Indian Oil,Indian Oil payment,Cash,,,N
+TXN000455,2025-07-28 14:18:13,2025-07,Cash,EXPENSE,DR,764.67,Uncategorised,MANUAL,others,Sharma General Store,UPI payment,Cash,,,N
+TXN000456,2025-07-30 12:07:21,2025-07,ICICI Credit Card,EXPENSE,DR,534.92,Food & Dining,MANUAL,FOOD,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000457,2025-07-30 12:51:52,2025-07,HDFC Savings,EXPENSE,DR,785.45,Groceries,RULE,,Blinkit,Blinkit payment,UPI,,,N
+TXN000458,2025-07-30 18:19:44,2025-07,SBI Savings,EXPENSE,DR,712.24,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000459,2025-07-30 21:49:24,2025-07,ICICI Credit Card,REFUND,CR,1137.13,Shopping,REFUND_ORIGINAL,,Decathlon,Refund - order cancelled,Credit Card,TXN000445,,N
+TXN000460,2025-07-31 09:01:54,2025-07,ICICI Credit Card,EXPENSE,DR,562.63,Food & Dining,MANUAL,FOOD,Starbucks,Starbucks payment,Credit Card,,,Y
+TXN000461,2025-07-31 09:30:00,2025-07,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Jul 2025,Net Banking,,,N
+TXN000462,2025-07-31 09:48:54,2025-07,SBI Savings,EXPENSE,DR,194.0,Food & Dining,MANUAL,FOOD,Chai Point,Chai Point payment,UPI,,,N
+TXN000463,2025-07-31 12:16:35,2025-07,SBI Savings,EXPENSE,DR,626.61,Uncategorised,MANUAL,Misc,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000464,2025-07-31 18:00:04,2025-07,SBI Savings,INCOME,CR,5000.0,Freelance,MANUAL,freelance income,Upwork,Freelance project payment,Net Banking,,,N
+TXN000465,2025-07-31 23:54:30,2025-07,HDFC Savings,EXPENSE,DR,422.16,Food & Dining,RULE,,Swiggy,Late night order,UPI,,,N
+TXN000466,2025-08-01 00:14:18,2025-08,SBI Savings,EXPENSE,DR,349.06,Food & Dining,RULE,,Zomato,Late night order,UPI,,,N
+TXN000467,2025-08-02 09:00:00,2025-08,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0022,N
+TXN000468,2025-08-02 09:00:00,2025-08,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0022,N
+TXN000469,2025-08-02 11:29:09,2025-08,HDFC Savings,EXPENSE,DR,598.67,Food & Dining,RULE,,Starbucks,Starbucks payment,UPI,,,N
+TXN000470,2025-08-03 10:15:00,2025-08,HDFC Savings,EXPENSE,DR,15000.0,Rent,MANUAL,Rent,Mr. R.K. Verma,House rent Aug 2025,Net Banking,,,N
+TXN000471,2025-08-03 11:48:02,2025-08,SBI Savings,EXPENSE,DR,3429.49,Shopping,RULE,,Croma,Croma payment,Debit Card,,,N
+TXN000472,2025-08-04 22:34:51,2025-08,HDFC Savings,EXPENSE,DR,680.21,Uncategorised,DEFAULT,,UPI-9810452231@ybl,UPI payment,UPI,,,N
+TXN000473,2025-08-05 06:00:00,2025-08,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,RULE,,Netflix,Netflix subscription,Credit Card,,,N
+TXN000474,2025-08-05 09:09:01,2025-08,SBI Savings,EXPENSE,DR,453.24,Food & Dining,RULE,,Domino's,Domino's payment,UPI,,,N
+TXN000475,2025-08-05 11:30:00,2025-08,HDFC Savings,TRANSFER,DR,4169.99,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Jul,Net Banking,,TRF-2025-0043,N
+TXN000476,2025-08-05 11:30:00,2025-08,ICICI Credit Card,TRANSFER,CR,4169.99,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Jul,Net Banking,,TRF-2025-0043,N
+TXN000477,2025-08-05 13:28:49,2025-08,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0023,N
+TXN000478,2025-08-05 13:28:49,2025-08,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0023,N
+TXN000479,2025-08-05 16:48:19,2025-08,ICICI Credit Card,EXPENSE,DR,423.83,Groceries,MANUAL,GROCERIES,Blinkit,Blinkit payment,Credit Card,,,N
+TXN000480,2025-08-06 12:25:21,2025-08,Paytm Wallet,EXPENSE,DR,189.32,Transport,MANUAL,Transport,Rapido,Rapido payment,Wallet,,,N
+TXN000481,2025-08-06 18:47:26,2025-08,HDFC Savings,EXPENSE,DR,189.26,Food & Dining,MANUAL,dining,Zomato,Zomato payment,UPI,,,N
+TXN000482,2025-08-07 08:24:05,2025-08,HDFC Savings,EXPENSE,DR,364.5,Food & Dining,RULE,,Domino's,Domino's payment,UPI,,,N
+TXN000483,2025-08-07 15:44:45,2025-08,ICICI Credit Card,EXPENSE,DR,482.92,Food & Dining,MANUAL,food,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000484,2025-08-08 08:04:26,2025-08,HDFC Savings,EXPENSE,DR,580.14,Food & Dining,MANUAL,Food and Dining,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000485,2025-08-08 14:30:31,2025-08,SBI Savings,EXPENSE,DR,2263.34,Utilities,RULE,,UPPCL,Electricity bill,UPI,,,N
+TXN000486,2025-08-08 17:05:04,2025-08,ICICI Credit Card,EXPENSE,DR,506.57,Education,RULE,,coursera,Coursera payment,Credit Card,,,Y
+TXN000487,2025-08-08 17:57:20,2025-08,HDFC Savings,EXPENSE,DR,625.46,Health,MANUAL,medical,Practo,Practo payment,UPI,,,N
+TXN000488,2025-08-09 06:00:00,2025-08,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000489,2025-08-09 09:41:34,2025-08,HDFC Savings,EXPENSE,DR,468.91,Food & Dining,MANUAL,dining,Starbucks,Starbucks payment,Unknown,,,N
+TXN000490,2025-08-10 16:54:14,2025-08,SBI Savings,EXPENSE,DR,225.38,Uncategorised,DEFAULT,,UPI-9810452231@ybl,UPI payment,Unknown,,,N
+TXN000491,2025-08-10 17:23:48,2025-08,HDFC Savings,EXPENSE,DR,150.48,Transport,MANUAL,travel local,Rapido,Rapido payment,UPI,,,N
+TXN000492,2025-08-10 21:18:56,2025-08,HDFC Savings,EXPENSE,DR,529.02,Entertainment,MANUAL,Entertainment,Smaaash,Smaaash payment,UPI,,,N
+TXN000493,2025-08-11 09:26:37,2025-08,HDFC Savings,EXPENSE,DR,547.73,Uncategorised,DEFAULT,,Local Vendor,UPI payment,UPI,,,N
+TXN000494,2025-08-11 16:21:52,2025-08,Paytm Wallet,EXPENSE,DR,418.12,Transport,MANUAL,Cab,Indian Oil,Indian Oil payment,Wallet,,,N
+TXN000495,2025-08-11 18:42:38,2025-08,HDFC Savings,EXPENSE,DR,330.96,Transport,MANUAL,travel local,Uber,Uber payment,UPI,,,N
+TXN000496,2025-08-12 09:58:28,2025-08,HDFC Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000497,2025-08-12 12:28:41,2025-08,HDFC Savings,EXPENSE,DR,996.83,Personal Care,MANUAL,Personal Care,Nykaa,Nykaa payment,UPI,,,N
+TXN000498,2025-08-12 18:39:35,2025-08,ICICI Credit Card,EXPENSE,DR,329.99,Food & Dining,RULE,,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000499,2025-08-14 08:04:07,2025-08,SBI Savings,EXPENSE,DR,216.02,Transport,RULE,,Rapido,Rapido payment,UPI,,,N
+TXN000500,2025-08-14 15:15:03,2025-08,HDFC Savings,EXPENSE,DR,155.84,Food & Dining,RULE,,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000501,2025-08-14 18:30:17,2025-08,ICICI Credit Card,EXPENSE,DR,561.39,Groceries,RULE,,Zepto,Zepto payment,Credit Card,,,N
+TXN000502,2025-08-15 06:00:00,2025-08,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,RULE,,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000503,2025-08-18 10:46:51,2025-08,HDFC Savings,EXPENSE,DR,228.37,Transport,MANUAL,Transport,Rapido,Rapido payment,UPI,,,N
+TXN000504,2025-08-20 08:58:03,2025-08,HDFC Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000505,2025-08-22 09:25:17,2025-08,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0024,N
+TXN000506,2025-08-22 09:25:17,2025-08,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0024,N
+TXN000507,2025-08-22 10:31:33,2025-08,HDFC Savings,EXPENSE,DR,369.53,Groceries,MANUAL,grocery,Blinkit,Blinkit payment,Debit Card,,,N
+TXN000508,2025-08-22 16:53:54,2025-08,ICICI Credit Card,EXPENSE,DR,1077.33,Groceries,RULE,,Blinkit,Blinkit payment,Credit Card,,,N
+TXN000509,2025-08-22 17:24:08,2025-08,HDFC Savings,EXPENSE,DR,505.01,Food & Dining,MANUAL,food,Swiggy,Swiggy payment,UPI,,,N
+TXN000510,2025-08-22 21:15:04,2025-08,HDFC Savings,EXPENSE,DR,1501.87,Education,MANUAL,education,Udemy,Udemy payment,UPI,,,N
+TXN000511,2025-08-24 16:28:35,2025-08,ICICI Credit Card,EXPENSE,DR,3398.47,Shopping,MANUAL,SHOPPING,Amazon,Amazon payment,Credit Card,,,N
+TXN000512,2025-08-24 21:34:02,2025-08,HDFC Savings,EXPENSE,DR,174.41,Food & Dining,MANUAL,dining,Chai Point,Chai Point payment,UPI,,,N
+TXN000513,2025-08-25 11:35:19,2025-08,ICICI Credit Card,EXPENSE,DR,1073.11,Groceries,MANUAL,GROCERIES,Reliance Fresh,Reliance Fresh payment,Credit Card,,,N
+TXN000514,2025-08-25 22:55:45,2025-08,Cash,EXPENSE,DR,368.19,Transport,MANUAL,travel local,Rapido,Rapido payment,Cash,,,N
+TXN000515,2025-08-26 10:50:50,2025-08,HDFC Savings,EXPENSE,DR,586.6,Groceries,RULE,,Blinkit,Blinkit payment,UPI,,,N
+TXN000516,2025-08-27 11:13:02,2025-08,ICICI Credit Card,EXPENSE,DR,416.18,Food & Dining,MANUAL,Food and Dining,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000517,2025-08-27 16:02:38,2025-08,ICICI Credit Card,EXPENSE,DR,409.31,Food & Dining,MANUAL,FOOD,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000518,2025-08-27 18:03:02,2025-08,HDFC Savings,EXPENSE,DR,272.68,Food & Dining,RULE,,Swiggy,Swiggy payment,UPI,,,N
+TXN000519,2025-08-28 14:39:44,2025-08,ICICI Credit Card,EXPENSE,DR,392.31,Entertainment,MANUAL,entertainment,PVR Cinemas,PVR Cinemas payment,Credit Card,,,N
+TXN000520,2025-08-28 16:54:47,2025-08,HDFC Savings,EXPENSE,DR,302.98,Transport,RULE,,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000521,2025-08-28 18:28:03,2025-08,HDFC Savings,EXPENSE,DR,321.61,Food & Dining,MANUAL,Food & Dining,Zomato,Zomato payment,UPI,,,N
+TXN000522,2025-08-29 09:30:00,2025-08,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Aug 2025,Net Banking,,,N
+TXN000523,2025-08-29 11:49:42,2025-08,ICICI Credit Card,EXPENSE,DR,606.45,Groceries,MANUAL,grocery,Reliance Fresh,Reliance Fresh payment,Credit Card,,,N
+TXN000524,2025-08-29 14:37:30,2025-08,HDFC Savings,EXPENSE,DR,317.27,Food & Dining,MANUAL,Food & Dining,Swiggy,Swiggy payment,UPI,,,N
+TXN000525,2025-08-29 23:50:25,2025-08,ICICI Credit Card,EXPENSE,DR,965.92,Personal Care,MANUAL,Personal Care,Nykaa,Nykaa payment,Credit Card,,,N
+TXN000526,2025-08-31 13:13:06,2025-08,HDFC Savings,EXPENSE,DR,226.92,Food & Dining,MANUAL,FOOD,Haldiram's,Haldiram's payment,Debit Card,,,N
+TXN000527,2025-08-31 13:31:44,2025-08,HDFC Savings,EXPENSE,DR,453.78,Health,MANUAL,medical,Practo,Practo payment,Debit Card,,,N
+TXN000528,2025-08-31 14:13:02,2025-08,ICICI Credit Card,REFUND,CR,183.42,Food & Dining,REFUND_ORIGINAL,,McDonald's,Partial refund,Credit Card,TXN000516,,N
+TXN000529,2025-08-31 14:26:55,2025-08,HDFC Savings,EXPENSE,DR,379.47,Transport,MANUAL,Cab,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000530,2025-08-31 15:10:43,2025-08,HDFC Savings,EXPENSE,DR,609.44,Food & Dining,MANUAL,food,Domino's,Domino's payment,UPI,,,N
+TXN000531,2025-08-31 21:47:03,2025-08,ICICI Credit Card,EXPENSE,DR,1476.39,Personal Care,MANUAL,salon,Lakme Salon,Lakme Salon payment,Credit Card,,,N
+TXN000532,2025-08-31 23:55:23,2025-08,HDFC Savings,EXPENSE,DR,291.63,Food & Dining,MANUAL,Food and Dining,Swiggy,Late night order,UPI,,,N
+TXN000533,2025-09-01 00:21:14,2025-09,SBI Savings,EXPENSE,DR,367.42,Food & Dining,MANUAL,Food & Dining,Zomato,Late night order,UPI,,,N
+TXN000534,2025-09-01 14:58:32,2025-09,HDFC Savings,EXPENSE,DR,1108.12,Health,MANUAL,medical,Tata 1mg,Tata 1mg payment,UPI,,,N
+TXN000535,2025-09-02 09:00:00,2025-09,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0025,N
+TXN000536,2025-09-02 09:00:00,2025-09,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0025,N
+TXN000537,2025-09-02 11:26:16,2025-09,HDFC Savings,EXPENSE,DR,724.72,Groceries,MANUAL,grocery,DMart,DMart payment,Debit Card,,,N
+TXN000538,2025-09-02 13:47:10,2025-09,ICICI Credit Card,EXPENSE,DR,2282.92,Shopping,MANUAL,SHOPPING,Decathlon,Decathlon payment,Credit Card,,,N
+TXN000539,2025-09-02 14:04:34,2025-09,Paytm Wallet,EXPENSE,DR,235.89,Food & Dining,MANUAL,food,Swiggy,Swiggy payment,Wallet,,,N
+TXN000540,2025-09-02 17:54:32,2025-09,HDFC Savings,EXPENSE,DR,612.36,Groceries,MANUAL,Grocery,DMart,DMart payment,UPI,,,N
+TXN000541,2025-09-02 21:36:00,2025-09,Paytm Wallet,EXPENSE,DR,161.38,Transport,MANUAL,Transport,Ola,Ola payment,Wallet,,,N
+TXN000542,2025-09-02 23:29:54,2025-09,ICICI Credit Card,EXPENSE,DR,1847.96,Shopping,MANUAL,Shopping,Flipkart,Flipkart payment,Credit Card,,,N
+TXN000543,2025-09-03 08:36:40,2025-09,ICICI Credit Card,EXPENSE,DR,670.41,Shopping,MANUAL,shopping,Amazon,Amazon payment,Credit Card,,,N
+TXN000544,2025-09-03 10:15:00,2025-09,HDFC Savings,EXPENSE,DR,15000.0,Rent,MANUAL,Rent,Mr. R.K. Verma,House rent Sep 2025,Net Banking,,,N
+TXN000545,2025-09-04 13:21:18,2025-09,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0026,N
+TXN000546,2025-09-04 13:21:18,2025-09,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0026,N
+TXN000547,2025-09-04 22:34:09,2025-09,HDFC Savings,EXPENSE,DR,464.47,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000548,2025-09-05 06:00:00,2025-09,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000549,2025-09-05 11:30:00,2025-09,HDFC Savings,TRANSFER,DR,12833.75,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Aug,Net Banking,,TRF-2025-0044,N
+TXN000550,2025-09-05 11:30:00,2025-09,ICICI Credit Card,TRANSFER,CR,12833.75,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Aug,Net Banking,,TRF-2025-0044,N
+TXN000551,2025-09-06 09:28:47,2025-09,HDFC Savings,EXPENSE,DR,68.44,Transport,MANUAL,travel local,Ola,Ola payment,UPI,,,N
+TXN000552,2025-09-06 15:36:09,2025-09,SBI Savings,EXPENSE,DR,631.23,Food & Dining,MANUAL,Food & Dining,Chai Point,Chai Point payment,UPI,,,N
+TXN000553,2025-09-06 19:23:40,2025-09,HDFC Savings,EXPENSE,DR,177.16,Transport,RULE,,Ola,Ola payment,UPI,,,N
+TXN000554,2025-09-08 14:31:38,2025-09,HDFC Savings,EXPENSE,DR,326.25,Transport,MANUAL,transport,Ola,Ola payment,UPI,,,N
+TXN000555,2025-09-08 15:01:55,2025-09,HDFC Savings,EXPENSE,DR,1257.31,Utilities,RULE,,UPPCL,Electricity bill,UPI,,,N
+TXN000556,2025-09-09 06:00:00,2025-09,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000557,2025-09-09 20:46:57,2025-09,HDFC Savings,EXPENSE,DR,273.91,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000558,2025-09-10 09:27:18,2025-09,Cash,EXPENSE,DR,72.26,Transport,RULE,,Uber,Uber payment,Cash,,,N
+TXN000559,2025-09-10 15:41:15,2025-09,SBI Savings,EXPENSE,DR,684.21,Health,RULE,,Practo,Practo payment,UPI,,,N
+TXN000560,2025-09-11 13:31:10,2025-09,HDFC Savings,EXPENSE,DR,188.62,Food & Dining,RULE,,McDonald's,McDonald's payment,UPI,,,N
+TXN000561,2025-09-11 20:50:28,2025-09,HDFC Savings,EXPENSE,DR,202.08,Uncategorised,DEFAULT,,UPI-9810452231@ybl,UPI payment,UPI,,,N
+TXN000562,2025-09-12 23:00:45,2025-09,HDFC Savings,EXPENSE,DR,445.76,Entertainment,RULE,,PVR Cinemas,PVR Cinemas payment,UPI,,,N
+TXN000563,2025-09-12 23:23:57,2025-09,SBI Savings,EXPENSE,DR,799.0,Utilities,RULE,,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000564,2025-09-13 22:22:34,2025-09,HDFC Savings,EXPENSE,DR,385.94,Uncategorised,DEFAULT,,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000565,2025-09-14 13:39:15,2025-09,HDFC Savings,EXPENSE,DR,295.9,Food & Dining,MANUAL,Food & Dining,Swiggy,Swiggy payment,UPI,,,N
+TXN000566,2025-09-15 06:00:00,2025-09,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,MANUAL,Subscriptions,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000567,2025-09-15 09:29:06,2025-09,HDFC Savings,EXPENSE,DR,148.22,Transport,RULE,,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000568,2025-09-15 15:15:49,2025-09,HDFC Savings,EXPENSE,DR,605.17,Groceries,MANUAL,GROCERIES,DMart,DMart payment,UPI,,,N
+TXN000569,2025-09-16 08:23:17,2025-09,HDFC Savings,EXPENSE,DR,671.66,Uncategorised,DEFAULT,,Local Vendor,UPI payment,UPI,,,N
+TXN000570,2025-09-17 09:26:24,2025-09,HDFC Savings,EXPENSE,DR,158.18,Transport,MANUAL,Transport,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000571,2025-09-18 13:22:39,2025-09,SBI Savings,EXPENSE,DR,320.74,Food & Dining,MANUAL,dining,Starbucks,Starbucks payment,Debit Card,,,N
+TXN000572,2025-09-19 14:11:52,2025-09,SBI Savings,EXPENSE,DR,294.9,Food & Dining,RULE,,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000573,2025-09-19 15:58:52,2025-09,ICICI Credit Card,EXPENSE,DR,520.14,Groceries,RULE,,Zepto,Zepto payment,Credit Card,,,N
+TXN000574,2025-09-20 16:05:13,2025-09,HDFC Savings,EXPENSE,DR,266.06,Food & Dining,MANUAL,FOOD,Zomato,Zomato payment,UPI,,,N
+TXN000575,2025-09-20 21:56:57,2025-09,HDFC Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000576,2025-09-20 22:05:32,2025-09,Paytm Wallet,EXPENSE,DR,168.13,Food & Dining,RULE,,Starbucks,Starbucks payment,Wallet,,,N
+TXN000577,2025-09-21 09:16:58,2025-09,HDFC Savings,EXPENSE,DR,497.27,Food & Dining,RULE,,Swiggy,Swiggy payment,UPI,,,N
+TXN000578,2025-09-21 13:37:57,2025-09,SBI Savings,EXPENSE,DR,223.61,Transport,MANUAL,Transport,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000579,2025-09-22 19:43:09,2025-09,ICICI Credit Card,EXPENSE,DR,1043.63,Shopping,RULE,,Ajio,Ajio payment,Credit Card,,,N
+TXN000580,2025-09-23 17:25:47,2025-09,HDFC Savings,EXPENSE,DR,259.85,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000581,2025-09-24 17:01:44,2025-09,HDFC Savings,EXPENSE,DR,581.56,Food & Dining,MANUAL,dining,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000582,2025-09-24 17:50:44,2025-09,ICICI Credit Card,EXPENSE,DR,1367.5,Shopping,MANUAL,shopping,Flipkart,Flipkart payment,Credit Card,,,N
+TXN000583,2025-09-25 08:42:53,2025-09,HDFC Savings,EXPENSE,DR,133.13,Transport,MANUAL,Cab,Ola,Ola payment,UPI,,,N
+TXN000584,2025-09-25 09:56:14,2025-09,ICICI Credit Card,EXPENSE,DR,794.22,Entertainment,RULE,,BookMyShow,BookMyShow payment,Credit Card,,,N
+TXN000585,2025-09-26 12:18:41,2025-09,HDFC Savings,EXPENSE,DR,269.23,Transport,RULE,,Ola,Ola payment,UPI,,,N
+TXN000586,2025-09-27 11:48:52,2025-09,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0027,N
+TXN000587,2025-09-27 11:48:52,2025-09,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0027,N
+TXN000588,2025-09-27 17:48:43,2025-09,HDFC Savings,EXPENSE,DR,382.33,Transport,MANUAL,Transport,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000589,2025-09-28 11:51:25,2025-09,SBI Savings,EXPENSE,DR,477.86,Food & Dining,RULE,,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000590,2025-09-28 20:11:12,2025-09,HDFC Savings,EXPENSE,DR,303.99,Transport,MANUAL,Transport,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000591,2025-09-29 09:57:31,2025-09,ICICI Credit Card,EXPENSE,DR,499.66,Food & Dining,MANUAL,FOOD,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000592,2025-09-29 11:24:03,2025-09,HDFC Savings,EXPENSE,DR,1069.87,Groceries,MANUAL,GROCERIES,DMart,DMart payment,UPI,,,N
+TXN000593,2025-09-30 09:30:00,2025-09,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Sep 2025,Net Banking,,,N
+TXN000594,2025-09-30 16:12:56,2025-09,ICICI Credit Card,EXPENSE,DR,481.86,Groceries,MANUAL,GROCERIES,Reliance Fresh,Reliance Fresh payment,Credit Card,,,N
+TXN000595,2025-09-30 18:45:08,2025-09,HDFC Savings,EXPENSE,DR,243.79,Food & Dining,RULE,,McDonald's,McDonald's payment,UPI,,,N
+TXN000596,2025-09-30 19:18:46,2025-09,ICICI Credit Card,EXPENSE,DR,1323.41,Shopping,MANUAL,shopping,Myntra,Myntra payment,Credit Card,,,N
+TXN000597,2025-09-30 21:59:05,2025-09,HDFC Savings,EXPENSE,DR,592.15,Groceries,MANUAL,Groceries,Zepto,Zepto payment,UPI,,,N
+TXN000598,2025-09-30 22:07:53,2025-09,HDFC Savings,EXPENSE,DR,536.94,Health,MANUAL,Medicine,Practo,Practo payment,Unknown,,,N
+TXN000599,2025-09-30 23:48:35,2025-09,HDFC Savings,EXPENSE,DR,537.53,Food & Dining,RULE,,Swiggy,Late night order,UPI,,,N
+TXN000600,2025-09-30 23:58:00,2025-09,SBI Savings,INCOME,CR,575.84,Interest,RULE,,SBI,Savings account interest,Net Banking,,,N
+TXN000601,2025-10-01 00:20:43,2025-10,HDFC Savings,EXPENSE,DR,362.01,Food & Dining,MANUAL,Food and Dining,Zomato,Late night order,UPI,,,N
+TXN000602,2025-10-01 09:45:59,2025-10,Paytm Wallet,EXPENSE,DR,406.57,Transport,MANUAL,travel local,Indian Oil,Indian Oil payment,Wallet,,,N
+TXN000603,2025-10-01 17:26:54,2025-10,HDFC Savings,EXPENSE,DR,2264.8,Travel,RULE,,IRCTC,IRCTC payment,UPI,,,N
+TXN000604,2025-10-01 19:58:48,2025-10,HDFC Savings,EXPENSE,DR,175.81,Uncategorised,DEFAULT,,UPI-9810452231@ybl,UPI payment,UPI,,,N
+TXN000605,2025-10-02 09:00:00,2025-10,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0028,N
+TXN000606,2025-10-02 09:00:00,2025-10,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0028,N
+TXN000607,2025-10-02 22:46:15,2025-10,HDFC Savings,EXPENSE,DR,272.77,Food & Dining,MANUAL,Food and Dining,Chai Point,Chai Point payment,Debit Card,,,N
+TXN000608,2025-10-03 10:15:00,2025-10,SBI Savings,EXPENSE,DR,15000.0,Rent,MANUAL,Rent,Mr. R.K. Verma,House rent Oct 2025,Net Banking,,,N
+TXN000609,2025-10-03 19:37:16,2025-10,ICICI Credit Card,EXPENSE,DR,585.71,Entertainment,RULE,,BookMyShow,BookMyShow payment,Credit Card,,,N
+TXN000610,2025-10-04 11:42:12,2025-10,HDFC Savings,EXPENSE,DR,319.24,Food & Dining,RULE,,Starbucks,Starbucks payment,UPI,,,N
+TXN000611,2025-10-04 13:11:05,2025-10,HDFC Savings,EXPENSE,DR,357.89,Uncategorised,DEFAULT,,Ramesh Kumar,UPI payment,UPI,,,N
+TXN000612,2025-10-04 22:26:19,2025-10,HDFC Savings,EXPENSE,DR,253.62,Entertainment,MANUAL,entertainment,BookMyShow,BookMyShow payment,UPI,,,N
+TXN000613,2025-10-05 06:00:00,2025-10,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000614,2025-10-05 09:20:56,2025-10,SBI Savings,EXPENSE,DR,988.4,Health,MANUAL,Medicine,Apollo Pharmacy,Apollo Pharmacy payment,Debit Card,,,N
+TXN000615,2025-10-05 11:30:00,2025-10,HDFC Savings,TRANSFER,DR,11728.71,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Sep,Net Banking,,TRF-2025-0045,N
+TXN000616,2025-10-05 11:30:00,2025-10,ICICI Credit Card,TRANSFER,CR,11728.71,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Sep,Net Banking,,TRF-2025-0045,N
+TXN000617,2025-10-06 08:15:11,2025-10,HDFC Savings,EXPENSE,DR,310.68,Transport,RULE,,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000618,2025-10-06 09:34:26,2025-10,ICICI Credit Card,EXPENSE,DR,1370.73,Shopping,MANUAL,SHOPPING,Decathlon,Decathlon payment,Credit Card,,,N
+TXN000619,2025-10-06 22:50:44,2025-10,ICICI Credit Card,REFUND,CR,1367.5,Shopping,REFUND_ORIGINAL,,Flipkart,Refund - order cancelled,Credit Card,TXN000582,,N
+TXN000620,2025-10-07 08:58:25,2025-10,ICICI Credit Card,EXPENSE,DR,1856.03,Shopping,MANUAL,Shopping,Myntra,Myntra payment,Credit Card,,,N
+TXN000621,2025-10-07 13:30:12,2025-10,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0029,N
+TXN000622,2025-10-07 13:30:12,2025-10,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0029,N
+TXN000623,2025-10-07 18:27:24,2025-10,HDFC Savings,EXPENSE,DR,796.01,Groceries,MANUAL,Grocery,DMart,DMart payment,UPI,,,N
+TXN000624,2025-10-08 09:43:49,2025-10,HDFC Savings,EXPENSE,DR,1850.38,Utilities,RULE,,UPPCL,Electricity bill,UPI,,,N
+TXN000625,2025-10-08 19:08:39,2025-10,HDFC Savings,EXPENSE,DR,538.83,Groceries,RULE,,DMart,DMart payment,Debit Card,,,N
+TXN000626,2025-10-09 06:00:00,2025-10,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000627,2025-10-09 21:00:53,2025-10,HDFC Savings,EXPENSE,DR,487.5,Food & Dining,MANUAL,Food & Dining,Starbucks,Starbucks payment,Debit Card,,,N
+TXN000628,2025-10-10 09:00:23,2025-10,Cash,EXPENSE,DR,471.74,Uncategorised,MANUAL,others,Shiv Shakti Enterprises,UPI payment,Cash,,,N
+TXN000629,2025-10-11 11:30:02,2025-10,HDFC Savings,EXPENSE,DR,385.74,Uncategorised,MANUAL,Misc,Ramesh Kumar,UPI payment,UPI,,,N
+TXN000630,2025-10-11 15:11:03,2025-10,HDFC Savings,EXPENSE,DR,945.52,Groceries,RULE,,Blinkit,Blinkit payment,UPI,,,N
+TXN000631,2025-10-11 17:27:18,2025-10,ICICI Credit Card,EXPENSE,DR,1740.23,Shopping,MANUAL,Shopping,Croma,Croma payment,Credit Card,,,N
+TXN000632,2025-10-11 19:36:22,2025-10,HDFC Savings,EXPENSE,DR,1743.36,Shopping,MANUAL,Shopping,Ajio,Ajio payment,UPI,,,N
+TXN000633,2025-10-12 11:03:45,2025-10,HDFC Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000634,2025-10-12 21:11:28,2025-10,HDFC Savings,EXPENSE,DR,604.14,Food & Dining,RULE,,Zomato,Zomato payment,UPI,,,N
+TXN000635,2025-10-14 10:04:25,2025-10,HDFC Savings,EXPENSE,DR,366.17,Transport,MANUAL,travel local,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000636,2025-10-14 15:56:18,2025-10,SBI Savings,EXPENSE,DR,304.45,Transport,MANUAL,transport,Ola,Ola payment,UPI,,,N
+TXN000637,2025-10-15 06:00:00,2025-10,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,MANUAL,Subscriptions,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000638,2025-10-15 09:40:52,2025-10,Paytm Wallet,EXPENSE,DR,638.22,Food & Dining,RULE,,Starbucks,Starbucks payment,Wallet,,,N
+TXN000639,2025-10-15 12:48:01,2025-10,HDFC Savings,EXPENSE,DR,398.15,Uncategorised,MANUAL,others,Gupta Traders,UPI payment,UPI,,,N
+TXN000640,2025-10-15 17:03:20,2025-10,Cash,EXPENSE,DR,51.54,Transport,RULE,,Rapido,Rapido payment,Cash,,,Y
+TXN000641,2025-10-16 08:05:33,2025-10,SBI Savings,EXPENSE,DR,524.39,Groceries,RULE,,Zepto,Zepto payment,Debit Card,,,N
+TXN000642,2025-10-17 12:00:54,2025-10,ICICI Credit Card,EXPENSE,DR,2703.91,Education,RULE,,Udemy,Udemy payment,Credit Card,,,N
+TXN000643,2025-10-19 22:28:50,2025-10,Paytm Wallet,EXPENSE,DR,285.7,Transport,MANUAL,Cab,Delhi Metro,Delhi Metro payment,Wallet,,,N
+TXN000644,2025-10-20 16:44:24,2025-10,HDFC Savings,EXPENSE,DR,481.68,Groceries,MANUAL,GROCERIES,BigBasket,BigBasket payment,Debit Card,,,N
+TXN000645,2025-10-20 18:18:57,2025-10,HDFC Savings,EXPENSE,DR,308.72,Transport,RULE,,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000646,2025-10-20 18:20:51,2025-10,HDFC Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000647,2025-10-22 14:11:24,2025-10,ICICI Credit Card,EXPENSE,DR,748.99,Entertainment,MANUAL,Entertainment,PVR Cinemas,PVR Cinemas payment,Credit Card,,,N
+TXN000648,2025-10-22 23:27:34,2025-10,SBI Savings,EXPENSE,DR,334.43,Groceries,RULE,,Blinkit,Blinkit payment,UPI,,,N
+TXN000649,2025-10-23 08:36:36,2025-10,ICICI Credit Card,EXPENSE,DR,361.48,Entertainment,MANUAL,entertainment,Smaaash,Smaaash payment,Credit Card,,,N
+TXN000650,2025-10-23 15:41:50,2025-10,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0030,N
+TXN000651,2025-10-23 15:41:50,2025-10,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0030,N
+TXN000652,2025-10-23 19:08:46,2025-10,HDFC Savings,EXPENSE,DR,844.55,Shopping,MANUAL,Shopping,Flipkart,Flipkart payment,Debit Card,,,N
+TXN000653,2025-10-24 09:50:04,2025-10,ICICI Credit Card,EXPENSE,DR,3963.22,Travel,MANUAL,trip,IndiGo,IndiGo payment,Credit Card,,,N
+TXN000654,2025-10-24 20:34:49,2025-10,ICICI Credit Card,EXPENSE,DR,469.33,Food & Dining,MANUAL,dining,Zomato,Zomato payment,Credit Card,,,N
+TXN000655,2025-10-24 21:10:07,2025-10,HDFC Savings,EXPENSE,DR,112.67,Transport,RULE,,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000656,2025-10-26 10:48:48,2025-10,SBI Savings,EXPENSE,DR,153.9,Food & Dining,RULE,,Starbucks,Starbucks payment,UPI,,,N
+TXN000657,2025-10-26 15:25:34,2025-10,SBI Savings,EXPENSE,DR,130.92,Transport,MANUAL,transport,Delhi Metro,Delhi Metro payment,UPI,,,N
+TXN000658,2025-10-26 15:39:57,2025-10,SBI Savings,EXPENSE,DR,73.53,Transport,MANUAL,travel local,Rapido,Rapido payment,UPI,,,N
+TXN000659,2025-10-26 22:52:02,2025-10,Cash,EXPENSE,DR,314.91,Transport,MANUAL,Cab,Uber,Uber payment,Cash,,,N
+TXN000660,2025-10-28 08:29:32,2025-10,HDFC Savings,EXPENSE,DR,300.3,Groceries,MANUAL,grocery,Blinkit,Blinkit payment,UPI,,,N
+TXN000661,2025-10-28 19:23:27,2025-10,Cash,EXPENSE,DR,135.83,Transport,MANUAL,Transport,Indian Oil,Indian Oil payment,Cash,,,Y
+TXN000662,2025-10-29 08:19:44,2025-10,HDFC Savings,EXPENSE,DR,752.59,Groceries,RULE,,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000663,2025-10-30 16:16:54,2025-10,HDFC Savings,EXPENSE,DR,249.44,Transport,MANUAL,Transport,Rapido,Rapido payment,UPI,,,N
+TXN000664,2025-10-30 18:21:36,2025-10,HDFC Savings,EXPENSE,DR,318.34,Food & Dining,MANUAL,FOOD,Starbucks,Starbucks payment,UPI,,,N
+TXN000665,2025-10-31 09:30:00,2025-10,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Oct 2025,Net Banking,,,N
+TXN000666,2025-10-31 11:37:06,2025-10,SBI Savings,EXPENSE,DR,535.08,Groceries,MANUAL,GROCERIES,Reliance Fresh,Reliance Fresh payment,UPI,,,N
+TXN000667,2025-10-31 23:50:00,2025-10,HDFC Savings,EXPENSE,DR,545.8,Food & Dining,MANUAL,Food and Dining,Swiggy,Late night order,UPI,,,N
+TXN000668,2025-11-01 00:12:01,2025-11,HDFC Savings,EXPENSE,DR,526.17,Food & Dining,MANUAL,FOOD,Zomato,Late night order,UPI,,,N
+TXN000669,2025-11-01 13:02:39,2025-11,SBI Savings,EXPENSE,DR,222.91,Personal Care,MANUAL,personal care,Urban Company,Urban Company payment,UPI,,,N
+TXN000670,2025-11-01 15:51:13,2025-11,Paytm Wallet,EXPENSE,DR,118.79,Transport,MANUAL,travel local,Delhi Metro,Delhi Metro payment,Wallet,,,N
+TXN000671,2025-11-02 09:00:00,2025-11,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0031,N
+TXN000672,2025-11-02 09:00:00,2025-11,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0031,N
+TXN000673,2025-11-03 10:15:00,2025-11,HDFC Savings,EXPENSE,DR,15000.0,Rent,MANUAL,Rent,Mr. R.K. Verma,House rent Nov 2025,Net Banking,,,N
+TXN000674,2025-11-03 17:03:49,2025-11,HDFC Savings,EXPENSE,DR,246.29,Transport,MANUAL,transport,Delhi Metro,Delhi Metro payment,UPI,,,Y
+TXN000675,2025-11-03 22:43:42,2025-11,HDFC Savings,EXPENSE,DR,614.25,Uncategorised,DEFAULT,,Ramesh Kumar,UPI payment,UPI,,,N
+TXN000676,2025-11-04 12:20:48,2025-11,Cash,EXPENSE,DR,84.22,Transport,RULE,,Ola,Ola payment,Cash,,,N
+TXN000677,2025-11-04 13:53:01,2025-11,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0033,N
+TXN000678,2025-11-04 13:53:01,2025-11,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0033,N
+TXN000679,2025-11-04 14:50:04,2025-11,ICICI Credit Card,REFUND,CR,3963.22,Travel,REFUND_ORIGINAL,,IndiGo,Refund - order cancelled,Credit Card,TXN000653,,N
+TXN000680,2025-11-04 18:38:13,2025-11,HDFC Savings,EXPENSE,DR,594.9,Uncategorised,MANUAL,Misc,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000681,2025-11-05 06:00:00,2025-11,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000682,2025-11-05 11:30:00,2025-11,HDFC Savings,TRANSFER,DR,13329.13,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Oct,Net Banking,,TRF-2025-0046,N
+TXN000683,2025-11-05 11:30:00,2025-11,ICICI Credit Card,TRANSFER,CR,13329.13,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Oct,Net Banking,,TRF-2025-0046,N
+TXN000684,2025-11-05 22:26:30,2025-11,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0032,N
+TXN000685,2025-11-05 22:26:30,2025-11,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0032,N
+TXN000686,2025-11-06 10:45:15,2025-11,HDFC Savings,EXPENSE,DR,69.79,Transport,RULE,,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000687,2025-11-06 14:59:56,2025-11,HDFC Savings,EXPENSE,DR,264.67,Food & Dining,MANUAL,FOOD,Zomato,Zomato payment,UPI,,,N
+TXN000688,2025-11-07 08:29:38,2025-11,ICICI Credit Card,EXPENSE,DR,607.75,Personal Care,MANUAL,personal care,Nykaa,Nykaa payment,Credit Card,,,N
+TXN000689,2025-11-07 23:27:27,2025-11,HDFC Savings,EXPENSE,DR,311.81,Food & Dining,MANUAL,food,Starbucks,Starbucks payment,UPI,,,N
+TXN000690,2025-11-08 13:34:40,2025-11,HDFC Savings,EXPENSE,DR,1757.38,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,N
+TXN000691,2025-11-09 06:00:00,2025-11,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,RULE,,Spotify,Spotify subscription,Credit Card,,,N
+TXN000692,2025-11-09 15:46:09,2025-11,HDFC Savings,EXPENSE,DR,171.0,Food & Dining,MANUAL,Food and Dining,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000693,2025-11-09 21:26:12,2025-11,ICICI Credit Card,EXPENSE,DR,795.01,Groceries,MANUAL,Grocery,BigBasket,BigBasket payment,Credit Card,,,N
+TXN000694,2025-11-09 22:17:34,2025-11,Cash,EXPENSE,DR,192.26,Transport,MANUAL,Transport,Rapido,Rapido payment,Cash,,,N
+TXN000695,2025-11-10 00:50:00,2025-11,HDFC Savings,REFUND,CR,545.8,Food & Dining,REFUND_ORIGINAL,,Swiggy,Refund - order cancelled,UPI,TXN000667,,N
+TXN000696,2025-11-10 08:02:21,2025-11,Cash,EXPENSE,DR,486.69,Uncategorised,DEFAULT,,UPI-9810452231@ybl,UPI payment,Cash,,,N
+TXN000697,2025-11-10 09:02:46,2025-11,HDFC Savings,EXPENSE,DR,670.57,Entertainment,RULE,,BookMyShow,BookMyShow payment,UPI,,,N
+TXN000698,2025-11-10 16:07:27,2025-11,ICICI Credit Card,EXPENSE,DR,279.67,Food & Dining,RULE,,Zomato,Zomato payment,Credit Card,,,N
+TXN000699,2025-11-10 23:00:59,2025-11,HDFC Savings,EXPENSE,DR,242.76,Food & Dining,RULE,,Swiggy,Swiggy payment,UPI,,,N
+TXN000700,2025-11-11 02:12:01,2025-11,HDFC Savings,REFUND,CR,381.9,Food & Dining,REFUND_ORIGINAL,,Zomato,Partial refund,UPI,TXN000668,,N
+TXN000701,2025-11-11 13:05:03,2025-11,HDFC Savings,EXPENSE,DR,1417.03,Shopping,MANUAL,Shopping,Amazon,Amazon payment,UPI,,,N
+TXN000702,2025-11-11 21:17:12,2025-11,Cash,EXPENSE,DR,692.41,Uncategorised,DEFAULT,,Gupta Traders,UPI payment,Cash,,,N
+TXN000703,2025-11-11 22:35:35,2025-11,HDFC Savings,EXPENSE,DR,218.6,Food & Dining,MANUAL,FOOD,Chai Point,Chai Point payment,Unknown,,,N
+TXN000704,2025-11-12 13:50:05,2025-11,HDFC Savings,EXPENSE,DR,958.31,Groceries,MANUAL,GROCERIES,Blinkit,Blinkit payment,UPI,,,N
+TXN000705,2025-11-12 16:49:25,2025-11,HDFC Savings,EXPENSE,DR,567.25,Food & Dining,MANUAL,food,McDonald's,McDonald's payment,UPI,,,N
+TXN000706,2025-11-12 19:44:30,2025-11,SBI Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000707,2025-11-14 13:52:47,2025-11,HDFC Savings,EXPENSE,DR,455.76,Personal Care,MANUAL,Personal Care,Lakme Salon,Lakme Salon payment,UPI,,,N
+TXN000708,2025-11-14 16:17:20,2025-11,SBI Savings,EXPENSE,DR,557.98,Food & Dining,MANUAL,FOOD,McDonald's,McDonald's payment,UPI,,,N
+TXN000709,2025-11-15 06:00:00,2025-11,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,RULE,,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000710,2025-11-15 23:12:30,2025-11,HDFC Savings,EXPENSE,DR,269.27,Food & Dining,MANUAL,food,Domino's,Domino's payment,UPI,,,N
+TXN000711,2025-11-16 08:06:02,2025-11,HDFC Savings,EXPENSE,DR,554.4,Food & Dining,MANUAL,Food & Dining,Swiggy,Swiggy payment,UPI,,,N
+TXN000712,2025-11-19 11:49:18,2025-11,HDFC Savings,EXPENSE,DR,304.98,Personal Care,RULE,,Urban Company,Urban Company payment,UPI,,,N
+TXN000713,2025-11-20 09:13:22,2025-11,SBI Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000714,2025-11-20 19:43:41,2025-11,ICICI Credit Card,EXPENSE,DR,1043.71,Education,RULE,,Unacademy,Unacademy payment,Credit Card,,,N
+TXN000715,2025-11-21 17:13:46,2025-11,HDFC Savings,EXPENSE,DR,333.55,Groceries,RULE,,DMart,DMart payment,UPI,,,N
+TXN000716,2025-11-23 12:12:23,2025-11,Paytm Wallet,EXPENSE,DR,287.24,Transport,MANUAL,travel local,Ola,Ola payment,Wallet,,,N
+TXN000717,2025-11-23 23:55:22,2025-11,HDFC Savings,EXPENSE,DR,839.8,Groceries,MANUAL,Grocery,DMart,DMart payment,Debit Card,,,N
+TXN000718,2025-11-24 11:55:06,2025-11,HDFC Savings,EXPENSE,DR,829.04,Groceries,RULE,,Zepto,Zepto payment,UPI,,,N
+TXN000719,2025-11-24 14:35:45,2025-11,Cash,EXPENSE,DR,549.99,Uncategorised,MANUAL,Misc,UPI-9810452231@ybl,UPI payment,Cash,,,N
+TXN000720,2025-11-24 14:57:16,2025-11,ICICI Credit Card,EXPENSE,DR,1341.83,Shopping,MANUAL,SHOPPING,Croma,Croma payment,Credit Card,,,N
+TXN000721,2025-11-24 15:57:51,2025-11,Paytm Wallet,EXPENSE,DR,267.41,Food & Dining,RULE,,Zomato,Zomato payment,Wallet,,,N
+TXN000722,2025-11-25 08:00:47,2025-11,HDFC Savings,EXPENSE,DR,233.87,Transport,MANUAL,Cab,Ola,Ola payment,UPI,,,N
+TXN000723,2025-11-25 15:01:19,2025-11,HDFC Savings,EXPENSE,DR,792.19,Uncategorised,MANUAL,misc,UPI-9810452231@ybl,UPI payment,UPI,,,N
+TXN000724,2025-11-26 09:50:53,2025-11,ICICI Credit Card,EXPENSE,DR,547.53,Shopping,MANUAL,shopping,Flipkart,Flipkart payment,Credit Card,,,N
+TXN000725,2025-11-26 13:25:37,2025-11,HDFC Savings,EXPENSE,DR,903.24,Shopping,MANUAL,Shopping,Myntra,Myntra payment,Debit Card,,,N
+TXN000726,2025-11-26 18:28:31,2025-11,SBI Savings,EXPENSE,DR,551.38,Uncategorised,DEFAULT,,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000727,2025-11-26 20:40:59,2025-11,ICICI Credit Card,EXPENSE,DR,433.79,Shopping,MANUAL,SHOPPING,Ajio,Ajio payment,Unknown,,,N
+TXN000728,2025-11-26 23:06:08,2025-11,ICICI Credit Card,EXPENSE,DR,877.59,Groceries,MANUAL,Grocery,Reliance Fresh,Reliance Fresh payment,Credit Card,,,N
+TXN000729,2025-11-28 09:30:00,2025-11,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Nov 2025,Net Banking,,,N
+TXN000730,2025-11-28 15:58:22,2025-11,ICICI Credit Card,EXPENSE,DR,1588.83,Shopping,RULE,,Myntra,Myntra payment,Credit Card,,,N
+TXN000731,2025-11-28 21:18:39,2025-11,HDFC Savings,EXPENSE,DR,727.56,Health,MANUAL,Medicine,Practo,Practo payment,UPI,,,N
+TXN000732,2025-11-29 08:54:19,2025-11,SBI Savings,EXPENSE,DR,737.07,Entertainment,RULE,,PVR Cinemas,PVR Cinemas payment,UPI,,,N
+TXN000733,2025-11-30 23:42:59,2025-11,SBI Savings,EXPENSE,DR,549.09,Food & Dining,RULE,,Swiggy,Late night order,UPI,,,Y
+TXN000734,2025-12-01 00:16:31,2025-12,HDFC Savings,EXPENSE,DR,317.45,Food & Dining,RULE,,Zomato,Late night order,UPI,,,N
+TXN000735,2025-12-01 09:46:54,2025-12,HDFC Savings,EXPENSE,DR,263.89,Transport,MANUAL,travel local,Uber,Uber payment,UPI,,,Y
+TXN000736,2025-12-01 18:58:22,2025-12,ICICI Credit Card,REFUND,CR,694.51,Shopping,REFUND_ORIGINAL,,Myntra,Partial refund,Credit Card,TXN000730,,N
+TXN000737,2025-12-02 09:00:00,2025-12,HDFC Savings,TRANSFER,DR,10000.0,Account Transfer,SYSTEM,,SBI Savings,Monthly savings transfer,Net Banking,,TRF-2025-0034,N
+TXN000738,2025-12-02 09:00:00,2025-12,SBI Savings,TRANSFER,CR,10000.0,Account Transfer,SYSTEM,,HDFC Savings,Monthly savings transfer,Net Banking,,TRF-2025-0034,N
+TXN000739,2025-12-02 14:58:34,2025-12,HDFC Savings,EXPENSE,DR,537.69,Food & Dining,MANUAL,Food and Dining,Zomato,Zomato payment,UPI,,,N
+TXN000740,2025-12-02 20:38:35,2025-12,ICICI Credit Card,EXPENSE,DR,349.68,Food & Dining,MANUAL,Food and Dining,McDonald's,McDonald's payment,Credit Card,,,N
+TXN000741,2025-12-03 10:15:00,2025-12,HDFC Savings,EXPENSE,DR,15000.0,Rent,RULE,,Mr. R.K. Verma,House rent Dec 2025,Net Banking,,,N
+TXN000742,2025-12-03 16:19:21,2025-12,HDFC Savings,EXPENSE,DR,421.12,Entertainment,RULE,,Smaaash,Smaaash payment,UPI,,,N
+TXN000743,2025-12-03 16:41:19,2025-12,HDFC Savings,EXPENSE,DR,1077.88,Groceries,MANUAL,GROCERIES,Blinkit,Blinkit payment,UPI,,,N
+TXN000744,2025-12-04 08:52:07,2025-12,HDFC Savings,EXPENSE,DR,402.14,Uncategorised,DEFAULT,,Sharma General Store,UPI payment,UPI,,,N
+TXN000745,2025-12-04 21:59:58,2025-12,HDFC Savings,EXPENSE,DR,633.87,Food & Dining,MANUAL,food,Swiggy,Swiggy payment,Debit Card,,,N
+TXN000746,2025-12-04 23:38:35,2025-12,ICICI Credit Card,REFUND,CR,349.68,Food & Dining,REFUND_ORIGINAL,,McDonald's,Refund - order cancelled,Credit Card,TXN000740,,N
+TXN000747,2025-12-05 06:00:00,2025-12,ICICI Credit Card,EXPENSE,DR,649.0,Subscriptions,MANUAL,Subscriptions,Netflix,Netflix subscription,Credit Card,,,N
+TXN000748,2025-12-05 08:55:31,2025-12,HDFC Savings,EXPENSE,DR,465.95,Entertainment,MANUAL,Entertainment,BookMyShow,BookMyShow payment,UPI,,,N
+TXN000749,2025-12-05 11:30:00,2025-12,HDFC Savings,TRANSFER,DR,4449.49,Account Transfer,SYSTEM,,ICICI Credit Card,Credit card bill payment Nov,Net Banking,,TRF-2025-0047,N
+TXN000750,2025-12-05 11:30:00,2025-12,ICICI Credit Card,TRANSFER,CR,4449.49,Account Transfer,SYSTEM,,HDFC Savings,Credit card bill payment Nov,Net Banking,,TRF-2025-0047,N
+TXN000751,2025-12-05 17:57:16,2025-12,HDFC Savings,EXPENSE,DR,648.42,Food & Dining,MANUAL,Food and Dining,Chai Point,Chai Point payment,UPI,,,N
+TXN000752,2025-12-06 10:50:53,2025-12,ICICI Credit Card,REFUND,CR,547.53,Shopping,REFUND_ORIGINAL,,Flipkart,Refund - order cancelled,Credit Card,TXN000724,,N
+TXN000753,2025-12-06 11:12:02,2025-12,HDFC Savings,EXPENSE,DR,310.06,Uncategorised,DEFAULT,,Sharma General Store,UPI payment,UPI,,,N
+TXN000754,2025-12-06 12:38:22,2025-12,SBI Savings,INCOME,CR,10000.0,Freelance,MANUAL,Freelance,Upwork,Freelance project payment,Net Banking,,,N
+TXN000755,2025-12-07 13:46:37,2025-12,HDFC Savings,EXPENSE,DR,361.51,Transport,MANUAL,transport,Indian Oil,Indian Oil payment,UPI,,,N
+TXN000756,2025-12-08 08:29:02,2025-12,ICICI Credit Card,EXPENSE,DR,2623.37,Travel,MANUAL,trip,IndiGo,IndiGo payment,Credit Card,,,N
+TXN000757,2025-12-08 13:57:57,2025-12,SBI Savings,EXPENSE,DR,1182.45,Utilities,MANUAL,Utilities,UPPCL,Electricity bill,UPI,,,N
+TXN000758,2025-12-08 23:00:13,2025-12,SBI Savings,EXPENSE,DR,269.92,Transport,RULE,,Uber,Uber payment,UPI,,,N
+TXN000759,2025-12-08 23:13:34,2025-12,SBI Savings,EXPENSE,DR,46.14,Transport,MANUAL,travel local,Rapido,Rapido payment,UPI,,,N
+TXN000760,2025-12-09 06:00:00,2025-12,ICICI Credit Card,EXPENSE,DR,119.0,Subscriptions,MANUAL,Subscriptions,Spotify,Spotify subscription,Credit Card,,,N
+TXN000761,2025-12-09 10:44:01,2025-12,HDFC Savings,EXPENSE,DR,4122.87,Travel,RULE,,IndiGo,IndiGo payment,UPI,,,N
+TXN000762,2025-12-09 22:11:42,2025-12,ICICI Credit Card,EXPENSE,DR,5139.11,Travel,RULE,,redBus,redBus payment,Credit Card,,,N
+TXN000763,2025-12-09 23:12:14,2025-12,HDFC Savings,EXPENSE,DR,553.75,Food & Dining,MANUAL,dining,Haldiram's,Haldiram's payment,Debit Card,,,N
+TXN000764,2025-12-10 16:16:44,2025-12,HDFC Savings,TRANSFER,DR,1500.0,Account Transfer,SYSTEM,,Paytm Wallet,Wallet top-up,UPI,,TRF-2025-0035,N
+TXN000765,2025-12-10 16:16:44,2025-12,Paytm Wallet,TRANSFER,CR,1500.0,Account Transfer,SYSTEM,,HDFC Savings,Wallet top-up,UPI,,TRF-2025-0035,N
+TXN000766,2025-12-11 13:59:07,2025-12,HDFC Savings,EXPENSE,DR,149.42,Food & Dining,RULE,,McDonald's,McDonald's payment,UPI,,,N
+TXN000767,2025-12-11 22:18:46,2025-12,ICICI Credit Card,EXPENSE,DR,208.48,Food & Dining,MANUAL,Food and Dining,Domino's,Domino's payment,Credit Card,,,N
+TXN000768,2025-12-12 12:05:36,2025-12,HDFC Savings,EXPENSE,DR,393.41,Food & Dining,RULE,,McDonald's,McDonald's payment,UPI,,,N
+TXN000769,2025-12-12 21:38:43,2025-12,HDFC Savings,EXPENSE,DR,799.0,Utilities,MANUAL,Utilities,Airtel Xstream,Broadband bill,UPI,,,N
+TXN000770,2025-12-13 13:44:36,2025-12,ICICI Credit Card,EXPENSE,DR,321.53,Food & Dining,MANUAL,FOOD,Starbucks,Starbucks payment,Credit Card,,,N
+TXN000771,2025-12-13 14:38:01,2025-12,ICICI Credit Card,EXPENSE,DR,1058.02,Shopping,MANUAL,SHOPPING,Myntra,Myntra payment,Credit Card,,,N
+TXN000772,2025-12-13 15:03:12,2025-12,HDFC Savings,EXPENSE,DR,520.94,Food & Dining,MANUAL,Food & Dining,Swiggy,Swiggy payment,UPI,,,N
+TXN000773,2025-12-13 18:58:08,2025-12,HDFC Savings,TRANSFER,DR,2000.0,Account Transfer,SYSTEM,,Cash,ATM cash withdrawal,Debit Card,,TRF-2025-0036,N
+TXN000774,2025-12-13 18:58:08,2025-12,Cash,TRANSFER,CR,2000.0,Account Transfer,SYSTEM,,HDFC Savings,ATM cash withdrawal,Debit Card,,TRF-2025-0036,N
+TXN000775,2025-12-13 19:03:51,2025-12,HDFC Savings,EXPENSE,DR,578.3,Food & Dining,MANUAL,Food and Dining,Haldiram's,Haldiram's payment,UPI,,,N
+TXN000776,2025-12-14 09:34:39,2025-12,HDFC Savings,EXPENSE,DR,294.5,Food & Dining,RULE,,Starbucks,Starbucks payment,UPI,,,N
+TXN000777,2025-12-14 13:07:30,2025-12,Cash,EXPENSE,DR,378.75,Uncategorised,MANUAL,Misc,Sharma General Store,UPI payment,Cash,,,N
+TXN000778,2025-12-14 14:04:56,2025-12,HDFC Savings,EXPENSE,DR,313.79,Uncategorised,MANUAL,Misc,Sharma General Store,UPI payment,UPI,,,N
+TXN000779,2025-12-14 21:00:12,2025-12,HDFC Savings,EXPENSE,DR,58.86,Transport,MANUAL,transport,Rapido,Rapido payment,UPI,,,N
+TXN000780,2025-12-15 06:00:00,2025-12,ICICI Credit Card,EXPENSE,DR,129.0,Subscriptions,MANUAL,Subscriptions,YouTube Premium,YouTube Premium subscription,Credit Card,,,N
+TXN000781,2025-12-15 17:37:27,2025-12,SBI Savings,EXPENSE,DR,962.87,Groceries,MANUAL,Groceries,Zepto,Zepto payment,UPI,,,N
+TXN000782,2025-12-15 19:23:40,2025-12,Paytm Wallet,EXPENSE,DR,491.0,Food & Dining,RULE,,Swiggy,Swiggy payment,Wallet,,,N
+TXN000783,2025-12-17 10:50:23,2025-12,ICICI Credit Card,EXPENSE,DR,204.09,Food & Dining,RULE,,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000784,2025-12-17 12:44:54,2025-12,SBI Savings,EXPENSE,DR,175.61,Food & Dining,RULE,,McDonald's,McDonald's payment,UPI,,,N
+TXN000785,2025-12-18 09:29:53,2025-12,Paytm Wallet,EXPENSE,DR,301.84,Transport,MANUAL,transport,Delhi Metro,Delhi Metro payment,Wallet,,,N
+TXN000786,2025-12-18 12:29:02,2025-12,ICICI Credit Card,REFUND,CR,2623.37,Travel,REFUND_ORIGINAL,,IndiGo,Refund - order cancelled,Credit Card,TXN000756,,N
+TXN000787,2025-12-18 17:16:21,2025-12,ICICI Credit Card,EXPENSE,DR,1339.3,Personal Care,RULE,,Lakme Salon,Lakme Salon payment,Credit Card,,,N
+TXN000788,2025-12-19 13:50:21,2025-12,SBI Savings,EXPENSE,DR,567.98,Uncategorised,DEFAULT,,Local Vendor,UPI payment,UPI,,,N
+TXN000789,2025-12-19 19:56:04,2025-12,SBI Savings,EXPENSE,DR,361.51,Food & Dining,MANUAL,Food and Dining,Zomato,Zomato payment,UPI,,,N
+TXN000790,2025-12-19 22:47:22,2025-12,ICICI Credit Card,EXPENSE,DR,442.34,Entertainment,RULE,,PVR Cinemas,PVR Cinemas payment,Credit Card,,,N
+TXN000791,2025-12-20 16:08:55,2025-12,HDFC Savings,EXPENSE,DR,349.0,Utilities,MANUAL,Utilities,Jio Recharge,Mobile recharge,UPI,,,N
+TXN000792,2025-12-21 22:53:46,2025-12,HDFC Savings,EXPENSE,DR,1056.98,Groceries,MANUAL,Grocery,Blinkit,Blinkit payment,Debit Card,,,N
+TXN000793,2025-12-22 14:14:57,2025-12,Cash,EXPENSE,DR,266.74,Uncategorised,DEFAULT,,UPI-9810452231@ybl,UPI payment,Cash,,,N
+TXN000794,2025-12-23 10:46:52,2025-12,SBI Savings,EXPENSE,DR,284.49,Food & Dining,MANUAL,Food & Dining,Zomato,Zomato payment,UPI,,,N
+TXN000795,2025-12-24 12:22:29,2025-12,SBI Savings,EXPENSE,DR,209.59,Food & Dining,RULE,,Chai Point,Chai Point payment,UPI,,,N
+TXN000796,2025-12-24 22:50:13,2025-12,ICICI Credit Card,EXPENSE,DR,2334.69,Shopping,MANUAL,shopping,Croma,Croma payment,Credit Card,,,N
+TXN000797,2025-12-25 12:23:54,2025-12,HDFC Savings,EXPENSE,DR,130.63,Food & Dining,MANUAL,FOOD,McDonald's,McDonald's payment,UPI,,,N
+TXN000798,2025-12-25 13:21:05,2025-12,ICICI Credit Card,EXPENSE,DR,567.03,Food & Dining,MANUAL,FOOD,Swiggy,Swiggy payment,Credit Card,,,N
+TXN000799,2025-12-25 17:44:53,2025-12,HDFC Savings,EXPENSE,DR,1041.0,Groceries,MANUAL,Grocery,Zepto,Zepto payment,UPI,,,N
+TXN000800,2025-12-25 19:24:26,2025-12,HDFC Savings,EXPENSE,DR,414.12,Transport,RULE,,Ola,Ola payment,UPI,,,N
+TXN000801,2025-12-26 08:31:15,2025-12,HDFC Savings,EXPENSE,DR,703.83,Entertainment,RULE,,Smaaash,Smaaash payment,UPI,,,N
+TXN000802,2025-12-27 08:19:31,2025-12,SBI Savings,EXPENSE,DR,157.62,Food & Dining,MANUAL,Food and Dining,Starbucks,Starbucks payment,UPI,,,N
+TXN000803,2025-12-27 09:58:24,2025-12,ICICI Credit Card,EXPENSE,DR,542.49,Groceries,MANUAL,Groceries,BigBasket,BigBasket payment,Credit Card,,,N
+TXN000804,2025-12-27 16:37:02,2025-12,Paytm Wallet,EXPENSE,DR,222.96,Food & Dining,RULE,,Haldiram's,Haldiram's payment,Wallet,,,N
+TXN000805,2025-12-28 13:46:52,2025-12,SBI Savings,REFUND,CR,284.49,Food & Dining,REFUND_ORIGINAL,,Zomato,Refund - order cancelled,UPI,TXN000794,,N
+TXN000806,2025-12-28 21:40:30,2025-12,HDFC Savings,EXPENSE,DR,189.82,Uncategorised,DEFAULT,,UPI-7042118890@paytm,UPI payment,UPI,,,N
+TXN000807,2025-12-29 16:13:20,2025-12,Paytm Wallet,EXPENSE,DR,110.16,Transport,MANUAL,travel local,Rapido,Rapido payment,Wallet,,,N
+TXN000808,2025-12-29 19:44:54,2025-12,HDFC Savings,EXPENSE,DR,308.53,Transport,MANUAL,transport,Rapido,Rapido payment,UPI,,,N
+TXN000809,2025-12-29 23:05:27,2025-12,HDFC Savings,EXPENSE,DR,622.76,Entertainment,RULE,,Smaaash,Smaaash payment,UPI,,,N
+TXN000810,2025-12-30 12:18:03,2025-12,Cash,EXPENSE,DR,249.78,Transport,RULE,,Delhi Metro,Delhi Metro payment,Cash,,,N
+TXN000811,2025-12-31 09:30:00,2025-12,HDFC Savings,INCOME,CR,74000.0,Salary,MANUAL,Salary,Infosys Ltd,Salary credit Dec 2025,Net Banking,,,N
+TXN000812,2025-12-31 10:22:13,2025-12,Cash,EXPENSE,DR,510.04,Uncategorised,MANUAL,others,Sharma General Store,UPI payment,Cash,,,N
+TXN000813,2025-12-31 13:05:32,2025-12,HDFC Savings,EXPENSE,DR,483.04,Food & Dining,MANUAL,FOOD,Swiggy,Swiggy payment,UPI,,,N
+TXN000814,2025-12-31 23:57:05,2025-12,HDFC Savings,EXPENSE,DR,475.55,Food & Dining,MANUAL,dining,Swiggy,Late night order,UPI,,,N
+TXN000815,2025-12-31 23:58:00,2025-12,SBI Savings,INCOME,CR,464.48,Interest,RULE,,SBI,Savings account interest,Net Banking,,,N
