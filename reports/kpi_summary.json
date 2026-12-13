@@ -1,0 +1,151 @@
+{
+  "period": "2025-01-01 to 2025-12-31",
+  "currency": "INR",
+  "raw_transactions": 852,
+  "accepted_transactions": 815,
+  "rejected_transactions": 37,
+  "transactions_by_type": {
+    "EXPENSE": 679,
+    "REFUND": 23,
+    "INCOME": 19,
+    "TRANSFER": 94
+  },
+  "total_income": 892957.38,
+  "gross_expense": 579236.35,
+  "total_refunds": 37467.92,
+  "net_expense": 541768.43,
+  "net_savings": 351188.95,
+  "savings_rate_pct": 39.33,
+  "annual_budget": 650400.0,
+  "budgeted_actual_spend": 513961.45,
+  "budgeted_utilisation_pct": 79.02,
+  "budget_status_counts": {
+    "OK": 70,
+    "WARNING": 40,
+    "BREACH": 34
+  },
+  "uncategorised_spend": 27806.98,
+  "uncategorised_pct": 5.13,
+  "refund_count": 23,
+  "refund_rate_pct": 6.47,
+  "average_monthly_net_expense": 45147.37,
+  "highest_spend_month": "2025-01",
+  "highest_spend_month_amount": 52856.88,
+  "lowest_spend_month": "2025-04",
+  "lowest_spend_month_amount": 37128.76,
+  "largest_category": "Rent",
+  "largest_category_amount": 180000.0,
+  "largest_category_share_pct": 33.22,
+  "top_payment_method_by_gross_expense": "UPI",
+  "top_payment_method_share_pct": 34.43,
+  "monthly": [
+    {
+      "month": "2025-01",
+      "income": 68000.0,
+      "gross_expense": 56269.08,
+      "refunds": 3412.2,
+      "net_expense": 52856.88,
+      "net_savings": 15143.12,
+      "savings_rate_pct": 22.27
+    },
+    {
+      "month": "2025-02",
+      "income": 68000.0,
+      "gross_expense": 37484.35,
+      "refunds": 0.0,
+      "net_expense": 37484.35,
+      "net_savings": 30515.65,
+      "savings_rate_pct": 44.88
+    },
+    {
+      "month": "2025-03",
+      "income": 68559.14,
+      "gross_expense": 45559.87,
+      "refunds": 3250.09,
+      "net_expense": 42309.78,
+      "net_savings": 26249.36,
+      "savings_rate_pct": 38.29
+    },
+    {
+      "month": "2025-04",
+      "income": 74000.0,
+      "gross_expense": 40007.92,
+      "refunds": 2879.16,
+      "net_expense": 37128.76,
+      "net_savings": 36871.24,
+      "savings_rate_pct": 49.83
+    },
+    {
+      "month": "2025-05",
+      "income": 74000.0,
+      "gross_expense": 53759.42,
+      "refunds": 11008.16,
+      "net_expense": 42751.26,
+      "net_savings": 31248.74,
+      "savings_rate_pct": 42.23
+    },
+    {
+      "month": "2025-06",
+      "income": 80357.92,
+      "gross_expense": 47109.9,
+      "refunds": 0.0,
+      "net_expense": 47109.9,
+      "net_savings": 33248.02,
+      "savings_rate_pct": 41.37
+    },
+    {
+      "month": "2025-07",
+      "income": 79000.0,
+      "gross_expense": 49856.39,
+      "refunds": 5976.89,
+      "net_expense": 43879.5,
+      "net_savings": 35120.5,
+      "savings_rate_pct": 44.46
+    },
+    {
+      "month": "2025-08",
+      "income": 74000.0,
+      "gross_expense": 49836.91,
+      "refunds": 183.42,
+      "net_expense": 49653.49,
+      "net_savings": 24346.51,
+      "savings_rate_pct": 32.9
+    },
+    {
+      "month": "2025-09",
+      "income": 74575.84,
+      "gross_expense": 45302.31,
+      "refunds": 0.0,
+      "net_expense": 45302.31,
+      "net_savings": 29273.53,
+      "savings_rate_pct": 39.25
+    },
+    {
+      "month": "2025-10",
+      "income": 74000.0,
+      "gross_expense": 52540.95,
+      "refunds": 1367.5,
+      "net_expense": 51173.45,
+      "net_savings": 22826.55,
+      "savings_rate_pct": 30.85
+    },
+    {
+      "month": "2025-11",
+      "income": 74000.0,
+      "gross_expense": 44732.59,
+      "refunds": 4890.92,
+      "net_expense": 39841.67,
+      "net_savings": 34158.33,
+      "savings_rate_pct": 46.16
+    },
+    {
+      "month": "2025-12",
+      "income": 84464.48,
+      "gross_expense": 56776.66,
+      "refunds": 4499.58,
+      "net_expense": 52277.08,
+      "net_savings": 32187.4,
+      "savings_rate_pct": 38.11
+    }
+  ]
+}
