@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Offline personal expense tracker and budget dashboard built from a 2025 transaction dataset.">
+  <title>Personal Expense Tracker | Budget Dashboard</title>
+  <script src="chart.umd.js"></script>
+  <script src="data.js"></script>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#111c2e;--panel2:#15243a;--line:#253752;--text:#edf3fc;--muted:#91a4bf;--blue:#6d9dff;--cyan:#42d6c5;--amber:#f3bf63;--red:#ff7488;--green:#68d6a5;--purple:#b09aff;--shadow:0 12px 34px rgba(0,0,0,.18)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 20% -10%,#1b3151 0,transparent 36%),var(--bg);color:var(--text);font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    .shell{max-width:1500px;margin:0 auto;padding:24px 28px 44px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:14px}.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(145deg,#6d9dff,#42d6c5);display:grid;place-items:center;color:#071322;font-size:24px;font-weight:900;box-shadow:0 8px 22px #3669b755}.eyebrow{color:var(--cyan);letter-spacing:.16em;font-size:10px;font-weight:800;text-transform:uppercase}.top h1{font-size:25px;letter-spacing:-.04em;margin:2px 0 0}.top h1 span{color:var(--blue)}.topmeta{color:var(--muted);text-align:right;font-size:12px}.topmeta strong{display:block;color:var(--text);font-size:13px;font-weight:650}
+    .filters{display:grid;grid-template-columns:repeat(4,minmax(150px,1fr)) auto;gap:10px;align-items:end;padding:14px;background:rgba(17,28,46,.88);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);margin-bottom:16px}.field label{display:block;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:0 0 6px 2px}.field select,.search{width:100%;background:#0c1728;color:var(--text);border:1px solid #2a3d5a;border-radius:10px;padding:10px 12px;outline:none;min-height:40px}.field select:focus,.search:focus{border-color:var(--blue);box-shadow:0 0 0 3px #6d9dff22}.reset{border:1px solid #38547a;background:#1b3152;color:#dce9ff;border-radius:10px;padding:10px 16px;min-height:40px;font-weight:700;cursor:pointer}.reset:hover{background:#27436e}
+    .nav{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 18px}.nav button{background:transparent;border:1px solid transparent;color:var(--muted);padding:9px 15px;border-radius:10px;font-weight:750;cursor:pointer}.nav button.active{background:#1b3152;border-color:#37547c;color:#fff}.nav button:hover{color:#fff}.page{display:none}.page.active{display:block}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:3px 0 12px}.section-head h2{font-size:19px;letter-spacing:-.025em;margin:0}.section-head p{color:var(--muted);margin:3px 0 0;font-size:12px}.hint{font-size:11px;color:var(--muted);text-align:right}
+    .kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:11px;margin-bottom:14px}.kpi{background:linear-gradient(155deg,#14233a,#101b2c);border:1px solid var(--line);border-radius:14px;padding:14px 15px;min-width:0;box-shadow:var(--shadow)}.kpi .label{color:var(--muted);font-size:11px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}.kpi .value{font-size:clamp(19px,2vw,25px);font-weight:800;letter-spacing:-.04em;margin:7px 0 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}.kpi .note{color:var(--muted);font-size:10px}.kpi.blue .value{color:var(--blue)}.kpi.cyan .value{color:var(--cyan)}.kpi.amber .value{color:var(--amber)}.kpi.red .value{color:var(--red)}.kpi.green .value{color:var(--green)}
+    .grid{display:grid;grid-template-columns:1.45fr 1fr;gap:13px;margin-bottom:13px}.grid.equal{grid-template-columns:1fr 1fr}.grid.thirds{grid-template-columns:repeat(3,1fr)}.card{background:rgba(17,28,46,.92);border:1px solid var(--line);border-radius:15px;padding:15px 16px;min-width:0;box-shadow:var(--shadow)}.card-head{display:flex;align-items:start;justify-content:space-between;gap:10px;margin-bottom:8px}.card h3{font-size:14px;margin:0;font-weight:800}.card .desc{color:var(--muted);font-size:11px;margin-top:3px}.chart-wrap{height:290px;position:relative}.chart-wrap.short{height:245px}.chart-wrap.tall{height:360px}.legend-note{color:var(--muted);font-size:10px;margin-top:7px}.table-wrap{max-height:375px;overflow:auto;border:1px solid #243650;border-radius:10px}table{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums}th,td{padding:9px 10px;border-bottom:1px solid #22334c;text-align:right;white-space:nowrap}th{position:sticky;top:0;background:#16253c;color:#9fb1ca;text-transform:uppercase;font-size:9px;letter-spacing:.09em;z-index:1}td:first-child,th:first-child{text-align:left}td.left{text-align:left}tbody tr:hover{background:#1b2b43}.tag{display:inline-block;padding:3px 7px;border-radius:999px;font-size:9px;font-weight:850;letter-spacing:.04em}.tag.BREACH{background:#542938;color:#ff9aab}.tag.WARNING{background:#4d4127;color:#f8d184}.tag.OK{background:#1c463e;color:#8be5c2}.positive{color:var(--green)}.negative{color:var(--red)}.muted{color:var(--muted)}.status-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 12px}.status-pill{border-radius:10px;padding:10px;background:#14233a;border:1px solid var(--line)}.status-pill b{display:block;font-size:20px}.status-pill span{font-size:10px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+    .table-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:9px 0 11px}.search{max-width:360px}.pager{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px}.pager button{background:#1b3152;color:#e2edff;border:1px solid #37547c;padding:7px 10px;border-radius:8px;cursor:pointer}.pager button:disabled{opacity:.35;cursor:not-allowed}.empty{padding:42px 18px;text-align:center;color:var(--muted)}.callout{background:#14253b;border:1px solid #2b4567;color:#bdcce0;padding:10px 13px;border-radius:10px;font-size:11px;margin:0 0 13px}.callout strong{color:#e8f1ff}.footer{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:24px;padding-top:15px;color:var(--muted);font-size:10px}.footer strong{color:#cfdbeb}
+    @media(max-width:1100px){.kpis{grid-template-columns:repeat(3,1fr)}.filters{grid-template-columns:repeat(2,minmax(130px,1fr)) auto}.grid,.grid.equal{grid-template-columns:1fr}.grid.thirds{grid-template-columns:1fr 1fr}}
+    @media(max-width:650px){.shell{padding:16px 12px 32px}.top{align-items:start}.top h1{font-size:20px}.topmeta{display:none}.filters{grid-template-columns:1fr 1fr}.filters .reset{grid-column:1/-1}.kpis{grid-template-columns:repeat(2,1fr)}.grid.thirds{grid-template-columns:1fr}.section-head{display:block}.hint{text-align:left;margin-top:5px}.chart-wrap{height:260px}.table-tools{display:block}.search{max-width:none;margin-bottom:8px}.footer{display:block}.footer span{display:block;margin-top:5px}}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <div class="brand"><div class="logo">₹</div><div><div class="eyebrow">Project 09 · Banking & Finance</div><h1>Personal Expense <span>Tracker</span></h1></div></div>
+    <div class="topmeta"><strong>2025 Ledger Intelligence</strong>Offline dashboard · Indian Rupees · 12 months</div>
+  </header>
+
+  <section class="filters" aria-label="Dashboard filters">
+    <div class="field"><label for="monthFilter">Month</label><select id="monthFilter"><option value="">All months · 2025</option></select></div>
+    <div class="field"><label for="categoryFilter">Category</label><select id="categoryFilter"><option value="">All categories</option></select></div>
+    <div class="field"><label for="accountFilter">Account</label><select id="accountFilter"><option value="">All accounts</option></select></div>
+    <div class="field"><label for="paymentFilter">Payment method</label><select id="paymentFilter"><option value="">All methods</option></select></div>
+    <button class="reset" id="resetFilters">Reset filters</button>
+  </section>
+
+  <nav class="nav" aria-label="Dashboard pages">
+    <button class="active" data-page="overview">01 · Overview</button>
+    <button data-page="analysis">02 · Expense analysis</button>
+    <button data-page="budget">03 · Budget monitoring</button>
+    <button data-page="transactions">04 · Transactions</button>
+  </nav>
+
+  <main>
+    <section class="page active" id="page-overview">
+      <div class="section-head"><div><h2>Financial overview</h2><p>Income, spending, savings and the monthly pattern across the selected period.</p></div><div class="hint" id="overviewContext"></div></div>
+      <div class="kpis" id="overviewKpis"></div>
+      <div class="grid">
+        <article class="card"><div class="card-head"><div><h3>Monthly income vs net expense</h3><div class="desc">Refunds reduce net expense in the month received.</div></div></div><div class="chart-wrap"><canvas id="trendChart"></canvas></div></article>
+        <article class="card"><div class="card-head"><div><h3>Net spending by category</h3><div class="desc">Expense transactions less refunds, grouped by assigned category.</div></div></div><div class="chart-wrap"><canvas id="categoryChart"></canvas></div></article>
+      </div>
+      <div class="grid equal">
+        <article class="card"><div class="card-head"><div><h3>Budget vs actual · monthly</h3><div class="desc">Budgetable categories only; click a month to focus the page.</div></div></div><div class="chart-wrap short"><canvas id="budgetTrendChart"></canvas></div></article>
+        <article class="card"><div class="card-head"><div><h3>Monthly savings summary</h3><div class="desc">Savings = income − net expense; transfers are excluded.</div></div></div><div class="table-wrap"><table id="monthlyTable"></table></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="page-analysis">
+      <div class="section-head"><div><h2>Expense analysis</h2><p>Identify major spending categories, merchants and payment channels.</p></div><div class="hint">Select a category in the chart to apply a page-wide filter.</div></div>
+      <div class="kpis" id="analysisKpis"></div>
+      <div class="grid">
+        <article class="card"><div class="card-head"><div><h3>Net expense by category</h3><div class="desc">The chart uses net spend; transfers and income are not counted as expenses.</div></div></div><div class="chart-wrap tall"><canvas id="categoryBarChart"></canvas></div></article>
+        <article class="card"><div class="card-head"><div><h3>Gross expense by payment method</h3><div class="desc">Purchases only, before refunds.</div></div></div><div class="chart-wrap"><canvas id="paymentChart"></canvas></div></article>
+      </div>
+      <div class="grid equal">
+        <article class="card"><div class="card-head"><div><h3>Top merchants by gross expense</h3><div class="desc">Purchase values before refunds.</div></div></div><div class="chart-wrap tall"><canvas id="merchantChart"></canvas></div></article>
+        <article class="card"><div class="card-head"><div><h3>Expense activity by weekday</h3><div class="desc">Gross purchase value on the transaction date's weekday.</div></div></div><div class="chart-wrap"><canvas id="weekdayChart"></canvas></div></article>
+      </div>
+      <div class="grid equal">
+        <article class="card"><div class="card-head"><div><h3>Account closing balances</h3><div class="desc" id="accountBalanceNote">Opening balance plus signed movements through the selected period.</div></div></div><div class="table-wrap"><table id="accountBalanceTable"></table></div></article>
+        <article class="card"><div class="card-head"><div><h3>Ledger composition</h3><div class="desc">Transfers remain visible for balance accounting but are excluded from income/expense KPIs.</div></div></div><div class="table-wrap"><table id="typeSummaryTable"></table></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="page-budget">
+      <div class="section-head"><div><h2>Budget monitoring</h2><p>Category-month allocations, utilisation and threshold status.</p></div></div>
+      <div class="callout" id="budgetFilterNote"><strong>Budget scope:</strong> Budgets are set by category and month. Account and payment-method filters affect transaction views, but cannot be applied to budgets because allocations are not split by account or payment method.</div>
+      <div class="kpis" id="budgetKpis"></div>
+      <div class="grid equal">
+        <article class="card"><div class="card-head"><div><h3>Budget status distribution</h3><div class="desc">OK below 80%; WARNING from 80% to 100%; BREACH above 100%.</div></div></div><div class="chart-wrap short"><canvas id="statusChart"></canvas></div></article>
+        <article class="card"><div class="card-head"><div><h3>Budget vs actual by category</h3><div class="desc">Totals over the currently selected month range.</div></div></div><div class="chart-wrap short"><canvas id="budgetCategoryChart"></canvas></div></article>
+      </div>
+      <article class="card"><div class="card-head"><div><h3>Category-month budget detail</h3><div class="desc">Positive variance means under budget; negative variance means overspend.</div></div><div class="hint" id="budgetRowCount"></div></div><div class="table-wrap"><table id="budgetTable"></table></div></article>
+    </section>
+
+    <section class="page" id="page-transactions">
+      <div class="section-head"><div><h2>Transaction explorer</h2><p>Search and inspect the cleaned 2025 transaction fact table.</p></div><div class="hint" id="transactionCount"></div></div>
+      <div class="card">
+        <div class="table-tools"><input class="search" id="transactionSearch" type="search" placeholder="Search merchant, description, ID, category or account…" aria-label="Search transactions"><div class="pager"><button id="prevPage">Previous</button><span id="pageLabel">Page 1</span><button id="nextPage">Next</button></div></div>
+        <div class="table-wrap"><table id="transactionTable"></table></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>Data source: provided 2025 INR transaction ZIP · 815 accepted rows from 852 raw rows.</span><span><strong>Method:</strong> transfers excluded from income/expense; refunds reduce net expense; uncategorised remains visible.</span></footer>
+</div>
+<script>
+(() => {
+  'use strict';
+  const D = window.EXPENSE_APP_DATA;
+  if (!D || !Array.isArray(D.transactions)) {
+    document.body.innerHTML = '<main style="padding:40px;color:white">Dashboard data file is missing. Run <code>python src/build_project.py</code> from the project folder.</main>';
+    return;
+  }
+  const $ = id => document.getElementById(id);
+  const palette = ['#6d9dff','#42d6c5','#f3bf63','#b09aff','#ff8299','#70d8a8','#7fc4ff','#f39e6d','#bb9bfa','#c4d66c','#f5a6d0','#9ab6d8'];
+  const money0 = v => new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(Number(v)||0);
+  const money2 = v => new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',minimumFractionDigits:2,maximumFractionDigits:2}).format(Number(v)||0);
+  const fmtNum = v => new Intl.NumberFormat('en-IN',{maximumFractionDigits:0}).format(Number(v)||0);
+  const pct = v => `${(Number(v)||0).toFixed(1)}%`;
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const sum = (rows, field) => rows.reduce((a,r)=>a+(Number(r[field])||0),0);
+  const groupSum = (rows, key, val) => {
+    const m = new Map();
+    rows.forEach(r => { const k=key(r); m.set(k,(m.get(k)||0)+(Number(val(r))||0)); });
+    return m;
+  };
+  const state = {month:'',category:'',account:'',payment:'',search:'',page:1,pageSize:25,charts:{}};
+  Chart.defaults.color = '#9eb0c9';
+  Chart.defaults.font.family = 'Inter, system-ui, sans-serif';
+  Chart.defaults.font.size = 11;
+  Chart.defaults.borderColor = '#263a55';
+  Chart.defaults.plugins.legend.labels.usePointStyle = true;
+  Chart.defaults.plugins.legend.labels.boxWidth = 8;
+  Chart.defaults.plugins.tooltip.backgroundColor = '#07111f';
+  Chart.defaults.plugins.tooltip.borderColor = '#385174';
+  Chart.defaults.plugins.tooltip.borderWidth = 1;
+  Chart.defaults.plugins.tooltip.padding = 10;
+
+  const addOptions = (id, values, labelFn=x=>x) => values.forEach(v => $(id).add(new Option(labelFn(v),v)));
+  addOptions('monthFilter', D.months, m => new Date(m+'-01T00:00:00').toLocaleString('en-IN',{month:'long',year:'numeric'}));
+  addOptions('categoryFilter', D.categories.map(x=>x.name).sort());
+  addOptions('accountFilter', D.accounts.map(x=>x.name).sort());
+  addOptions('paymentFilter', D.paymentMethods.map(x=>x.name).sort());
+
+  function filteredTransactions() {
+    return D.transactions.filter(r => (!state.month || r.month===state.month)
+      && (!state.category || r.category===state.category)
+      && (!state.account || r.account===state.account)
+      && (!state.payment || r.payment===state.payment));
+  }
+  function filteredBudgets() {
+    return D.budgets.filter(r => (!state.month || r.month===state.month)
+      && (!state.category || r.category===state.category));
+  }
+  function setChart(id, config) {
+    if (state.charts[id]) state.charts[id].destroy();
+    const canvas = $(id);
+    if (!canvas) return;
+    state.charts[id] = new Chart(canvas, config);
+  }
+  function axesOptions(horizontal=false) {
+    return {
+      responsive:true, maintainAspectRatio:false,
+      indexAxis: horizontal ? 'y' : 'x',
+      plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:ctx=>`${ctx.dataset.label || ctx.label}: ${money2(ctx.parsed.y ?? ctx.parsed.x ?? ctx.raw)}`}}},
+      scales:{x:{grid:{color:'#20324b'},ticks:{color:'#91a4bf'}},y:{grid:{color:'#20324b'},ticks:{color:'#91a4bf'}}}
+    };
+  }
+  function makeKpi(label, value, note, cls='') {
+    return `<div class="kpi ${cls}"><div class="label">${esc(label)}</div><div class="value">${esc(value)}</div><div class="note">${esc(note)}</div></div>`;
+  }
+  function rowsByMonth(rows) {
+    const grouped = new Map(D.months.map(m=>[m,{income:0,gross:0,refunds:0,net:0}]));
+    rows.forEach(r=>{
+      const m=grouped.get(r.month); if(!m)return;
+      if(r.type==='INCOME')m.income+=r.amount;
+      if(r.type==='EXPENSE')m.gross+=r.amount;
+      if(r.type==='REFUND')m.refunds+=r.amount;
+      m.net+=r.netSpend;
+    });
+    return [...grouped.entries()].filter(([m])=>!state.month || m===state.month);
+  }
+  function renderOverview(rows, budgets) {
+    const expenseRows=rows.filter(r=>r.type==='EXPENSE');
+    const refundRows=rows.filter(r=>r.type==='REFUND');
+    const incomeRows=rows.filter(r=>r.type==='INCOME');
+    const gross=sum(expenseRows,'amount'), refunds=sum(refundRows,'amount'), net=gross-refunds;
+    const income=sum(incomeRows,'amount'), savings=income-net, savingsRate=income?100*savings/income:0;
+    const statuses={OK:0,WARNING:0,BREACH:0}; budgets.forEach(r=>statuses[r.status]++);
+    $('overviewKpis').innerHTML = [
+      makeKpi('Total income',money0(income),`${incomeRows.length} income entries`,'blue'),
+      makeKpi('Gross expenses',money0(gross),'Before refunds','amber'),
+      makeKpi('Refunds',money0(refunds),`${refundRows.length} refund entries`,'cyan'),
+      makeKpi('Net expenses',money0(net),'Gross expenses less refunds','red'),
+      makeKpi('Net savings',money0(savings),`Savings rate ${pct(savingsRate)}`,'green'),
+      makeKpi('Budget breaches',fmtNum(statuses.BREACH),`${statuses.WARNING} warning · ${statuses.OK} OK`,'red')
+    ].join('');
+    $('overviewContext').textContent = `${fmtNum(rows.length)} selected ledger rows · ${D.period}`;
+
+    const months=rowsByMonth(rows), labels=months.map(([m])=>m);
+    setChart('trendChart',{type:'line',data:{labels,datasets:[
+      {label:'Income',data:months.map(([,v])=>v.income),borderColor:'#6d9dff',backgroundColor:'#6d9dff22',tension:.3,fill:true,pointRadius:3},
+      {label:'Net expense',data:months.map(([,v])=>v.net),borderColor:'#42d6c5',backgroundColor:'#42d6c522',tension:.3,fill:true,pointRadius:3}
+    ]},options:{...axesOptions(),onClick:(evt,els)=>{if(els.length){state.month=labels[els[0].index];syncFilters();renderAll();}}}});
+
+    const catMap=groupSum(rows.filter(r=>r.netSpend!==0),r=>r.category,r=>r.netSpend);
+    const catEntries=[...catMap.entries()].filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
+    setChart('categoryChart',{type:'doughnut',data:{labels:catEntries.map(x=>x[0]),datasets:[{data:catEntries.map(x=>x[1]),backgroundColor:catEntries.map((_,i)=>palette[i%palette.length]),borderColor:'#111c2e',borderWidth:3,hoverOffset:6}]},options:{responsive:true,maintainAspectRatio:false,cutout:'62%',plugins:{legend:{position:'right',labels:{font:{size:10},padding:10}},tooltip:{callbacks:{label:c=>`${c.label}: ${money2(c.raw)}`}}},onClick:(evt,els)=>{if(els.length){state.category=catEntries[els[0].index][0];syncFilters();renderAll();}}}});
+
+    const budgetMonths=D.months.filter(m=>!state.month||m===state.month);
+    const bByMonth=new Map(budgetMonths.map(m=>[m,{budget:0,actual:0}]));
+    budgets.forEach(r=>{const v=bByMonth.get(r.month);if(v){v.budget+=r.budget;v.actual+=r.actual;}});
+    setChart('budgetTrendChart',{type:'bar',data:{labels:[...bByMonth.keys()],datasets:[
+      {label:'Allocated budget',data:[...bByMonth.values()].map(v=>v.budget),backgroundColor:'#f3bf63aa',borderRadius:5},
+      {label:'Budgeted actual',data:[...bByMonth.values()].map(v=>v.actual),backgroundColor:'#6d9dff',borderRadius:5}
+    ]},options:{...axesOptions(),onClick:(evt,els)=>{if(els.length){state.month=[...bByMonth.keys()][els[0].index];syncFilters();renderAll();}}}});
+
+    const monthlyHTML = `<thead><tr><th>Month</th><th>Income</th><th>Net expense</th><th>Savings</th><th>Savings rate</th></tr></thead><tbody>${months.map(([m,v])=>{const s=v.income-v.net;return `<tr><td class="left">${esc(m)}</td><td>${money2(v.income)}</td><td>${money2(v.net)}</td><td class="${s>=0?'positive':'negative'}">${money2(s)}</td><td>${pct(v.income?100*s/v.income:0)}</td></tr>`;}).join('')}</tbody>`;
+    $('monthlyTable').innerHTML=monthlyHTML;
+  }
+  function renderAnalysis(rows) {
+    const expenses=rows.filter(r=>r.type==='EXPENSE');
+    const refunds=rows.filter(r=>r.type==='REFUND');
+    const gross=sum(expenses,'amount'), net=gross-sum(refunds,'amount');
+    const uniqMerchants=new Set(expenses.map(r=>r.merchant)).size;
+    const uncat=sum(rows.filter(r=>r.category==='Uncategorised'),'netSpend');
+    $('analysisKpis').innerHTML=[
+      makeKpi('Purchase transactions',fmtNum(expenses.length),'Expense rows','blue'),
+      makeKpi('Gross purchase value',money0(gross),'Refunds not deducted','amber'),
+      makeKpi('Net expense',money0(net),'After refunds','cyan'),
+      makeKpi('Unique merchants',fmtNum(uniqMerchants),'Within the selected filter','blue'),
+      makeKpi('Uncategorised spend',money0(uncat),net?`${pct(100*uncat/net)} of selected net spend`:'No selected spend','red'),
+      makeKpi('Refund entries',fmtNum(refunds.length),'Refunds remain distinct from income','green')
+    ].join('');
+
+    const cats=groupSum(rows.filter(r=>r.netSpend!==0),r=>r.category,r=>r.netSpend);
+    const entries=[...cats.entries()].sort((a,b)=>b[1]-a[1]).slice(0,14);
+    setChart('categoryBarChart',{type:'bar',data:{labels:entries.map(x=>x[0]),datasets:[{label:'Net spend',data:entries.map(x=>x[1]),backgroundColor:entries.map((_,i)=>palette[i%palette.length]),borderRadius:5}]},options:{...axesOptions(true),plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>money2(c.raw)}}},onClick:(evt,els)=>{if(els.length){state.category=entries[els[0].index][0];syncFilters();renderAll();}}}});
+
+    const pay=groupSum(expenses,r=>r.payment,r=>r.amount); const payEntries=[...pay.entries()].sort((a,b)=>b[1]-a[1]);
+    setChart('paymentChart',{type:'doughnut',data:{labels:payEntries.map(x=>x[0]),datasets:[{data:payEntries.map(x=>x[1]),backgroundColor:payEntries.map((_,i)=>palette[i%palette.length]),borderColor:'#111c2e',borderWidth:3}]},options:{responsive:true,maintainAspectRatio:false,cutout:'58%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>`${c.label}: ${money2(c.raw)}`}}}}});
+
+    const merch=groupSum(expenses,r=>r.merchant,r=>r.amount); const merchEntries=[...merch.entries()].sort((a,b)=>b[1]-a[1]).slice(0,12);
+    setChart('merchantChart',{type:'bar',data:{labels:merchEntries.map(x=>x[0]),datasets:[{label:'Gross expense',data:merchEntries.map(x=>x[1]),backgroundColor:'#42d6c5',borderRadius:5}]},options:{...axesOptions(true),plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>money2(c.raw)}}}}});
+
+    const weekNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    const weekdays=new Map(weekNames.map(n=>[n,0]));
+    expenses.forEach(r=>{const n=weekNames[new Date(r.date+'T12:00:00').getDay()];weekdays.set(n,(weekdays.get(n)||0)+r.amount);});
+    setChart('weekdayChart',{type:'bar',data:{labels:weekNames,datasets:[{label:'Gross expense',data:weekNames.map(n=>weekdays.get(n)),backgroundColor:'#b09aff',borderRadius:5}]},options:{...axesOptions(),plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>money2(c.raw)}}}}});
+
+    const endMonth=state.month || '2025-12';
+    const cutoff=endMonth+'-31';
+    const balanceRows=D.accounts.map(a=>{
+      const movement=sum(D.transactions.filter(r=>r.accountId===a.id && r.date<=cutoff),'balanceEffect');
+      return {...a,movement,closing:a.openingBalance+movement};
+    });
+    $('accountBalanceNote').textContent=`Cumulative balance through ${endMonth}; account/payment/category filters do not change account movements.`;
+    $('accountBalanceTable').innerHTML=`<thead><tr><th>Account</th><th>Type</th><th>Opening</th><th>Movement</th><th>Closing</th></tr></thead><tbody>${balanceRows.map(a=>`<tr><td class="left">${esc(a.name)}</td><td>${esc(a.type)}</td><td>${money2(a.openingBalance)}</td><td class="${a.movement>=0?'positive':'negative'}">${money2(a.movement)}</td><td class="${a.closing>=0?'positive':'negative'}">${money2(a.closing)}</td></tr>`).join('')}</tbody>`;
+    const types=['INCOME','EXPENSE','REFUND','TRANSFER'];
+    $('typeSummaryTable').innerHTML=`<thead><tr><th>Type</th><th>Rows</th><th>Amount</th><th>Net-spend effect</th></tr></thead><tbody>${types.map(t=>{const subset=rows.filter(r=>r.type===t);return `<tr><td class="left">${t}</td><td>${fmtNum(subset.length)}</td><td>${money2(sum(subset,'amount'))}</td><td>${money2(sum(subset,'netSpend'))}</td></tr>`;}).join('')}</tbody>`;
+  }
+  function renderBudget(budgets) {
+    const total=sum(budgets,'budget'), actual=sum(budgets,'actual'), remaining=total-actual;
+    const status={OK:0,WARNING:0,BREACH:0};budgets.forEach(r=>status[r.status]++);
+    $('budgetKpis').innerHTML=[
+      makeKpi('Allocated budget',money0(total),'Selected category-month rows','blue'),
+      makeKpi('Budgeted actual',money0(actual),total?`${pct(100*actual/total)} utilisation`:'No allocation','cyan'),
+      makeKpi('Remaining allocation',money0(remaining),'Budget less actual',remaining>=0?'green':'red'),
+      makeKpi('Breaches',fmtNum(status.BREACH),'Actual above budget','red'),
+      makeKpi('Warnings',fmtNum(status.WARNING),'At least 80% and up to 100%','amber'),
+      makeKpi('Within budget',fmtNum(status.OK),'Below 80% utilisation','green')
+    ].join('');
+    $('budgetFilterNote').innerHTML = `<strong>Budget scope:</strong> budgets are defined by category and month. ${state.account||state.payment?'The account/payment filter is active for transaction pages but does not change the budget calculations. Clear it for an unfiltered transaction comparison.':'Account and payment-method filters do not apply to budget totals.'}`;
+
+    setChart('statusChart',{type:'doughnut',data:{labels:['Within budget','Warning','Breach'],datasets:[{data:[status.OK,status.WARNING,status.BREACH],backgroundColor:['#42c99a','#f3bf63','#ff7488'],borderColor:'#111c2e',borderWidth:3}]},options:{responsive:true,maintainAspectRatio:false,cutout:'58%',plugins:{legend:{position:'bottom'}}}});
+
+    const catBudget=groupSum(budgets,r=>r.category,r=>r.budget),catActual=groupSum(budgets,r=>r.category,r=>r.actual);
+    const cats=[...new Set([...catBudget.keys(),...catActual.keys()])].sort((a,b)=>(catActual.get(b)||0)-(catActual.get(a)||0));
+    setChart('budgetCategoryChart',{type:'bar',data:{labels:cats,datasets:[{label:'Budget',data:cats.map(c=>catBudget.get(c)||0),backgroundColor:'#f3bf63aa',borderRadius:4},{label:'Actual',data:cats.map(c=>catActual.get(c)||0),backgroundColor:'#6d9dff',borderRadius:4}]},options:{...axesOptions(true),plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${money2(c.raw)}`}}},onClick:(evt,els)=>{if(els.length){state.category=cats[els[0].index];syncFilters();renderAll();}}}});
+
+    const sorted=[...budgets].sort((a,b)=>({BREACH:0,WARNING:1,OK:2}[a.status]-({BREACH:0,WARNING:1,OK:2}[b.status])) || b.utilisation-a.utilisation || a.month.localeCompare(b.month));
+    $('budgetRowCount').textContent=`${sorted.length} budget rows`;
+    $('budgetTable').innerHTML=`<thead><tr><th>Month</th><th>Category</th><th>Budget</th><th>Actual net spend</th><th>Variance</th><th>Utilisation</th><th>Status</th></tr></thead><tbody>${sorted.map(r=>`<tr><td class="left">${esc(r.month)}</td><td class="left">${esc(r.category)}</td><td>${money2(r.budget)}</td><td>${money2(r.actual)}</td><td class="${r.variance>=0?'positive':'negative'}">${money2(r.variance)}</td><td>${pct(r.utilisation)}</td><td><span class="tag ${r.status}">${r.status}</span></td></tr>`).join('')}</tbody>`;
+  }
+  function renderTransactions(rows) {
+    const q=state.search.trim().toLowerCase();
+    const filtered=rows.filter(r=>!q || [r.id,r.dateTime,r.merchant,r.description,r.category,r.account,r.payment,r.type].some(v=>String(v).toLowerCase().includes(q)))
+      .sort((a,b)=>b.dateTime.localeCompare(a.dateTime));
+    const pages=Math.max(1,Math.ceil(filtered.length/state.pageSize));
+    state.page=Math.min(state.page,pages);
+    const start=(state.page-1)*state.pageSize;
+    const pageRows=filtered.slice(start,start+state.pageSize);
+    $('transactionCount').textContent=`${filtered.length} matching rows`;
+    $('pageLabel').textContent=`Page ${state.page} / ${pages}`;
+    $('prevPage').disabled=state.page<=1;$('nextPage').disabled=state.page>=pages;
+    $('transactionTable').innerHTML=`<thead><tr><th>Date / time</th><th>Transaction ID</th><th>Merchant / description</th><th>Category</th><th>Account</th><th>Payment</th><th>Type</th><th>Amount</th><th>Net impact</th></tr></thead><tbody>${pageRows.map(r=>`<tr><td>${esc(r.dateTime)}</td><td>${esc(r.id)}</td><td class="left">${esc(r.merchant)}<br><span class="muted">${esc(r.description)}</span></td><td class="left">${esc(r.category)}</td><td class="left">${esc(r.account)}</td><td class="left">${esc(r.payment)}</td><td><span class="tag ${r.type==='REFUND'?'OK':r.type==='EXPENSE'?'WARNING':'BREACH'}">${esc(r.type)}</span></td><td>${money2(r.amount)}</td><td class="${r.netSpend<0?'positive':r.netSpend>0?'negative':''}">${money2(r.netSpend)}</td></tr>`).join('') || '<tr><td colspan="9" class="empty">No transactions match these filters.</td></tr>'}</tbody>`;
+  }
+  function syncFilters() {
+    $('monthFilter').value=state.month;$('categoryFilter').value=state.category;$('accountFilter').value=state.account;$('paymentFilter').value=state.payment;
+  }
+  function renderAll() {
+    const rows=filteredTransactions();
+    const budgets=filteredBudgets();
+    renderOverview(rows,budgets);
+    renderAnalysis(rows);
+    renderBudget(budgets);
+    renderTransactions(rows);
+  }
+  [['monthFilter','month'],['categoryFilter','category'],['accountFilter','account'],['paymentFilter','payment']].forEach(([id,key])=>{
+    $(id).addEventListener('change',()=>{state[key]=$(id).value;state.page=1;renderAll();});
+  });
+  $('resetFilters').addEventListener('click',()=>{state.month=state.category=state.account=state.payment='';state.page=1;state.search='';$('transactionSearch').value='';syncFilters();renderAll();});
+  $('transactionSearch').addEventListener('input',e=>{state.search=e.target.value;state.page=1;renderTransactions(filteredTransactions());});
+  $('prevPage').addEventListener('click',()=>{state.page--;renderTransactions(filteredTransactions());});
+  $('nextPage').addEventListener('click',()=>{state.page++;renderTransactions(filteredTransactions());});
+  document.querySelectorAll('[data-page]').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b===btn));
+    document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===`page-${btn.dataset.page}`));
+    if(state.charts.trendChart) Object.values(state.charts).forEach(c=>c.resize());
+  }));
+  renderAll();
+})();
+</script>
+</body>
+</html>
